@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261120-4@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] ตอบรับประชุม Age
  -Friendly Community (QR)
 DESCRIPTION:สสอ./รพ.สต. 2 คน · ประชุม 23 พ
@@ -35,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261123-2@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] ประชุมขับเคลื
  ่อนพื้นที่ต้นแบบชุมชนที่
  เป็นมิตรต่อผู้สูงอายุ (Age-Frien
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261126-4@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] ประชุมยกระดับ
  มหัศจรรย์ 2\,500 วัน (Facebook Live) 26–27 พ.
  ย.
@@ -94,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-1@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] ปิดรับสมัครอบ
  รมดูแลสุขภาพผู้สูงอายุ กร
  มการแพทย์ (อบรม 6–8 ม.ค. 70)
@@ -122,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-5@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] ประชุม WCC และโร
  งเรียนพ่อแม่แบบผสมผสาน (Facebo
  ok Live) 30 พ.ย.–1 ธ.ค.
@@ -150,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261201-1@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] Refresher Care Manager เขต 3 (onsi
  te)
 DESCRIPTION:(เกี่ยวเนื่อง 683) · ห้อง Gran
@@ -175,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
  ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
@@ -202,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-6@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] ประชุมชี้แจงต
  ัวชี้วัดผู้สูงอายุเสี่ยง
  ได้รับการดูแล / DMS Care Tools (Facebook Live)
@@ -231,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-4@ssobanrai.uthai
-DTSTAMP:20261218T093121Z
+DTSTAMP:20261218T093330Z
 SUMMARY:[นงลักษณ์] ปิดรับสมัครอง
  ค์กรสาวไทยแก้มแดงต้นแบบ ป
  ี 2570
