@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SSO Banrai//Letters calendar//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:งานตามหนังสือ สสอ.บ้าน
+ ไร่ — วิวรรธน์
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:t20261221-3@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[พัฒนา + วิวรรธน์] ส่งแบบต
+ อบรับประชุมคณะทำงาน TO BE NUMBER ONE
+  (24 ธ.ค.)
+DESCRIPTION:(อีเมลดูในหนังสือ)\nหนั
+ งสือรับ 885\nผู้รับผิดชอบ: พัฒ
+ นา + วิวรรธน์\nรายละเอียดเต็
+ มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ส่งแบบตอบรับ
+ ประชุมคณะทำงาน TO BE NUMBER ONE (24 ธ.ค.)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ส่งแบบตอบรับปร
+ ะชุมคณะทำงาน TO BE NUMBER ONE (24 ธ.ค.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261221-4@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[พัฒนา + วิวรรธน์] ประชุมช
+ ี้แจงแนวทางควบคุมการบริโ
+ ภคผลิตภัณฑ์ยาสูบ เขต 3 (Webex)
+DESCRIPTION:Meeting number 2554 336 2381 · Password ดูในหนั
+ งสือ · เวลาดูตามระเบียบวาร
+ ะ\nหนังสือรับ 888\nผู้รับผิดชอ
+ บ: พัฒนา + วิวรรธน์\nรายละเอี
+ ยดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ประชุมชี้แจง
+ แนวทางควบคุมการบริโภคผลิ
+ ตภัณฑ์ยาสูบ เขต 3 (Webex)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ประชุมชี้แจงแน
+ วทางควบคุมการบริโภคผลิตภ
+ ัณฑ์ยาสูบ เขต 3 (Webex)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261224-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา + วิวร
+ รธน์] ประชุมคณะทำงานโครงกา
+ ร TO BE NUMBER ONE จ.อุทัยธานี
+DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
+ ชนก ชั้น 2 สสจ. · เช้าวันเดีย
+ วกันมี พอ.สว. ที่ ต.หนองบ่มก
+ ล้วย\nหนังสือรับ 885\nผู้รับผิ
+ ดชอบ: สสอ.บ้านไร่ + พัฒนา + วิ
+ วรรธน์\nรายละเอียดเต็มดูใน
+ หนังสือ e-Office
+DTSTART:20261224T063000Z
+DTEND:20261224T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมคณะทำง
+ านโครงการ TO BE NUMBER ONE จ.อุทัยธาน
+ ี
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
+ ทำงานโครงการ TO BE NUMBER ONE จ.อุทัย
+ ธานี
+END:VALARM
+END:VEVENT
+END:VCALENDAR

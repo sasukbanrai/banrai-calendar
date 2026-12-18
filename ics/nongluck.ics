@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SSO Banrai//Letters calendar//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:งานตามหนังสือ สสอ.บ้าน
+ ไร่ — คุณนงลักษณ์
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:t20261201-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณนงลักษณ์] Refresher Care Manager เข
+ ต 3 (onsite)
+DESCRIPTION:(เกี่ยวเนื่อง 683) · ห้อง Gran
+ d Ballroom · มอบคุณนงลักษณ์แจ้ง CM\n
+ หนังสือรับ 722\nผู้รับผิดชอบ: 
+ คุณนงลักษณ์\nรายละเอียดเต็
+ มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: Refresher Care Manager เขต 3 (o
+ nsite)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: Refresher Care Manager เขต 3 (onsite)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261215-6@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + คุณนงลักษณ
+ ์ + จุฑามณี] สอบ OSCE อสพ. กลุ่ม A
+DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
+ รารถนา อาคารทองคำรักษาจัน
+ ทร์ รพ.ทัพทัน · อ.บ้านไร่: รพ.
+ บ้านไร่ 3 + สสอ. 2\nหนังสือรับ 866
+ \, 880\nผู้รับผิดชอบ: สสอ.บ้านไร
+ ่ + คุณนงลักษณ์ + จุฑามณี\nราย
+ ละเอียดเต็มดูในหนังสือ e-Offic
+ e
+DTSTART:20261215T013000Z
+DTEND:20261215T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: สอบ OSCE อสพ. กลุ
+ ่ม A
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: สอบ OSCE อสพ. 
+ กลุ่ม A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261218-6@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณนงลักษณ์] ประชุมชี้แ
+ จงตัวชี้วัดผู้สูงอายุเสี
+ ่ยงได้รับการดูแล / DMS Care Tools (Faceboo
+ k Live)
+DESCRIPTION:09.00–12.00 น. · เพจ Institute of Geriatric Medicine
+ \, DMS\, MOPH\, Thailand\nหนังสือรับ 895\nผู้ร
+ ับผิดชอบ: คุณนงลักษณ์\nรายล
+ ะเอียดเต็มดูในหนังสือ e-Office
+DTSTART:20261218T020000Z
+DTEND:20261218T050000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมชี้แจง
+ ตัวชี้วัดผู้สูงอายุเสี่ย
+ งได้รับการดูแล / DMS Care Tools (Facebook Live
+ )
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมชี้
+ แจงตัวชี้วัดผู้สูงอายุเส
+ ี่ยงได้รับการดูแล / DMS Care Tools (Face
+ book Live)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261231-4@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณนงลักษณ์] ปิดรับสมัค
+ รองค์กรสาวไทยแก้มแดงต้นแ
+ บบ ปี 2570
+DESCRIPTION:สมัครทาง QR · ร่วมกิจกรร
+ มได้ถึง 15 ก.ค. 70\nหนังสือรับ 842\n
+ ผู้รับผิดชอบ: คุณนงลักษณ์\n
+ รายละเอียดเต็มดูในหนังสื
+ อ e-Office
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ปิดรับสมัครอ
+ งค์กรสาวไทยแก้มแดงต้นแบบ 
+ ปี 2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ปิดรับสมัครองค
+ ์กรสาวไทยแก้มแดงต้นแบบ ปี 
+ 2570
+END:VALARM
+END:VEVENT
+END:VCALENDAR

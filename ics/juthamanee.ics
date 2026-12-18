@@ -1,0 +1,216 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SSO Banrai//Letters calendar//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:งานตามหนังสือ สสอ.บ้าน
+ ไร่ — จุฑามณี
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:t20261202-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
+ ยภาพคนพิการและผู้ดูแล (Hybrid\, 
+ Webex)
+DESCRIPTION:13.00–17.30 น. · E-Certificate\nหนังสือร
+ ับ 777\nผู้รับผิดชอบ: จุฑามณี\n
+ รายละเอียดเต็มดูในหนังสื
+ อ e-Office
+DTSTART:20261202T060000Z
+DTEND:20261202T103000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมพัฒนาศ
+ ักยภาพคนพิการและผู้ดูแล (Hyb
+ rid\, Webex)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมพัฒ
+ นาศักยภาพคนพิการและผู้ดู
+ แล (Hybrid\, Webex)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261214-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จุฑามณี] ลงทะเบียนประชุ
+ ม D-RTI plus เขต 3 (QR)
+DESCRIPTION:ประชุมจริงวันพฤหัสที่
+  17 ธ.ค. 69 (ตามหนังสือ สคร.3) · สสอ.
+  1 + เครือข่ายอำเภอ 1 · โรงแรม 42
+ C นครสวรรค์\nหนังสือรับ 800\nผู
+ ้รับผิดชอบ: จุฑามณี\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ลงทะเบียนประ
+ ชุม D-RTI plus เขต 3 (QR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ลงทะเบียนประชุ
+ ม D-RTI plus เขต 3 (QR)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261215-6@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + คุณนงลักษณ
+ ์ + จุฑามณี] สอบ OSCE อสพ. กลุ่ม A
+DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
+ รารถนา อาคารทองคำรักษาจัน
+ ทร์ รพ.ทัพทัน · อ.บ้านไร่: รพ.
+ บ้านไร่ 3 + สสอ. 2\nหนังสือรับ 866
+ \, 880\nผู้รับผิดชอบ: สสอ.บ้านไร
+ ่ + คุณนงลักษณ์ + จุฑามณี\nราย
+ ละเอียดเต็มดูในหนังสือ e-Offic
+ e
+DTSTART:20261215T013000Z
+DTEND:20261215T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: สอบ OSCE อสพ. กลุ
+ ่ม A
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: สอบ OSCE อสพ. 
+ กลุ่ม A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261217-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
+ ยภาพเครือข่ายป้องกันการบ
+ าดเจ็บจากอุบัติเหตุทางถน
+ น (D-RTI plus) เขต 3
+DESCRIPTION:ห้องประชุมวีนัส โรงแร
+ ม 42C เดอะชิค นครสวรรค์ · เบิก
+ เบี้ยเลี้ยง/พาหนะต้นสังกั
+ ด\nหนังสือรับ 800\nผู้รับผิดชอ
+ บ: จุฑามณี\nรายละเอียดเต็มด
+ ูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ประชุมพัฒนาศ
+ ักยภาพเครือข่ายป้องกันกา
+ รบาดเจ็บจากอุบัติเหตุทาง
+ ถนน (D-RTI plus) เขต 3
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ประชุมพัฒนาศัก
+ ยภาพเครือข่ายป้องกันการบ
+ าดเจ็บจากอุบัติเหตุทางถน
+ น (D-RTI plus) เขต 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261218-3@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จุฑามณี] ตอบรับประชุมคณ
+ ะกรรมการ DM/HT จังหวัด ครั้งที
+ ่ 1/2570 (QR)
+DESCRIPTION:ประชุม 22 ธ.ค. 69\nหนังสือรั
+ บ 830\nผู้รับผิดชอบ: จุฑามณี\nร
+ ายละเอียดเต็มดูในหนังสือ e
+ -Office
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ คณะกรรมการ DM/HT จังหวัด ครั้ง
+ ที่ 1/2570 (QR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมคณ
+ ะกรรมการ DM/HT จังหวัด ครั้งที
+ ่ 1/2570 (QR)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261222-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + จุฑามณี] ประ
+ ชุมคณะกรรมการพัฒนาระบบบร
+ ิการสุขภาพด้านเบาหวานและ
+ ความดันโลหิตสูง จ.อุทัยธาน
+ ี ครั้งที่ 1/2570
+DESCRIPTION:13.30–16.30 น. · ห้องประชุมบรม 
+ ชั้น 2 สสจ. · สสอ. หรือผู้แทน (
+ จุฑามณี)\nหนังสือรับ 830\nผู้ร
+ ับผิดชอบ: สสอ.บ้านไร่ + จุฑา
+ มณี\nรายละเอียดเต็มดูในหนั
+ งสือ e-Office
+DTSTART:20261222T063000Z
+DTEND:20261222T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมคณะกรร
+ มการพัฒนาระบบบริการสุขภา
+ พด้านเบาหวานและความดันโล
+ หิตสูง จ.อุทัยธานี ครั้งที
+ ่ 1/2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
+ กรรมการพัฒนาระบบบริการสุ
+ ขภาพด้านเบาหวานและความดั
+ นโลหิตสูง จ.อุทัยธานี ครั้
+ งที่ 1/2570
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261225-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จุฑามณี] ตอบแบบสำรวจข้อ
+ มูลเจ้าหน้าที่ สสอ. และพนั
+ กงานขับรถยนต์ (QR ไฟล์ MFD)
+DESCRIPTION:สคร.3\nหนังสือรับ 811\nผู้ร
+ ับผิดชอบ: จุฑามณี\nรายละเอี
+ ยดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบแบบสำรวจข
+ ้อมูลเจ้าหน้าที่ สสอ. และพ
+ นักงานขับรถยนต์ (QR ไฟล์ MFD)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบแบบสำรวจข้อ
+ มูลเจ้าหน้าที่ สสอ. และพนั
+ กงานขับรถยนต์ (QR ไฟล์ MFD)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,245 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SSO Banrai//Letters calendar//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:งานตามหนังสือ สสอ.บ้าน
+ ไร่ — คุณศิวรินทร์
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:t20261201-3@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] ส่งเอกสาร
+ หมอไทยดีเด่นแห่งชาติ ปี 2570 
+ ถึง สสจ. (ถ้ามีผู้สมัคร)
+DESCRIPTION:หนังสือพิมพ์ "วันจันทร
+ ์ที่ 1 ธ.ค. 2570" ควรยืนยันวันกั
+ บ สสจ.\nหนังสือรับ 746\nผู้รับผ
+ ิดชอบ: คุณศิวรินทร์\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ส่งเอกสารหมอ
+ ไทยดีเด่นแห่งชาติ ปี 2570 ถึง 
+ สสจ. (ถ้ามีผู้สมัคร)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ส่งเอกสารหมอไท
+ ยดีเด่นแห่งชาติ ปี 2570 ถึง สส
+ จ. (ถ้ามีผู้สมัคร)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261205-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] ตอบรับประ
+ ชุมตรวจสอบและระบุชนิดกัญ
+ ชา (18 ธ.ค. Zoom)
+DESCRIPTION:ส่งแบบตอบรับตามสิ่งที
+ ่ส่งมาด้วย 1\nหนังสือรับ 828\nผ
+ ู้รับผิดชอบ: คุณศิวรินทร์\n
+ รายละเอียดเต็มดูในหนังสื
+ อ e-Office
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ ตรวจสอบและระบุชนิดกัญชา (18 
+ ธ.ค. Zoom)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมตร
+ วจสอบและระบุชนิดกัญชา (18 ธ.
+ ค. Zoom)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261211-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] บันทึกข้อ
+ มูลสำรวจรายการยาสมุนไพรแ
+ ละการจัดบริการยาปรุงเฉพา
+ ะราย
+DESCRIPTION:ภายใน 11 ธ.ค. 69 · สอบถาม (ชื่
+ อดูในหนังสือ) (เบอร์ดูในหน
+ ังสือ)\nหนังสือรับ 798\nผู้รับ
+ ผิดชอบ: คุณศิวรินทร์\nรายละ
+ เอียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: บันทึกข้อมูล
+ สำรวจรายการยาสมุนไพรและก
+ ารจัดบริการยาปรุงเฉพาะรา
+ ย
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: บันทึกข้อมูลสำ
+ รวจรายการยาสมุนไพรและการ
+ จัดบริการยาปรุงเฉพาะราย
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261211-3@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] ส่งข้อมูล
+ การจัดซื้อและการผลิตยาจา
+ กสมุนไพร
+DESCRIPTION:ส่ง (อีเมลดูในหนังสือ) ·
+  แบบสำรวจคนละชุดกับหนังสื
+ อรับ 798\nหนังสือรับ 836\nผู้รับ
+ ผิดชอบ: คุณศิวรินทร์\nรายละ
+ เอียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ส่งข้อมูลการ
+ จัดซื้อและการผลิตยาจากสม
+ ุนไพร
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ส่งข้อมูลการจั
+ ดซื้อและการผลิตยาจากสมุน
+ ไพร
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261215-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] ปิดรับสมั
+ ครคัดเลือกผลิตภัณฑ์สมุนไ
+ พรพรีเมียม ปี 2570
+DESCRIPTION:กรมการแพทย์แผนไทยฯ · ส
+ มัครทาง QR\nหนังสือรับ 742\nผู้ร
+ ับผิดชอบ: คุณศิวรินทร์\nราย
+ ละเอียดเต็มดูในหนังสือ e-Offic
+ e
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ปิดรับสมัครค
+ ัดเลือกผลิตภัณฑ์สมุนไพรพ
+ รีเมียม ปี 2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ปิดรับสมัครคัด
+ เลือกผลิตภัณฑ์สมุนไพรพรี
+ เมียม ปี 2570
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261218-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] ประชุมเชิ
+ งปฏิบัติการตรวจสอบและระบ
+ ุชนิดกัญชา (Zoom)
+DESCRIPTION:08.30–17.00 น. · Zoom ID 986 6804 1520 รหัส ดู
+ ในหนังสือ\nหนังสือรับ 828\nผู้
+ รับผิดชอบ: คุณศิวรินทร์\nรา
+ ยละเอียดเต็มดูในหนังสือ e-Of
+ fice
+DTSTART:20261218T013000Z
+DTEND:20261218T100000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมเชิงปฏ
+ ิบัติการตรวจสอบและระบุชน
+ ิดกัญชา (Zoom)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมเชิ
+ งปฏิบัติการตรวจสอบและระบ
+ ุชนิดกัญชา (Zoom)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261229-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] รายงานผลต
+ รวจเฝ้าระวังกระเช้าของขว
+ ัญปีใหม่
+DESCRIPTION:ส่งกลุ่มงานคุ้มครองผู
+ ้บริโภคและเภสัชสาธารณสุข 
+ สสจ. · แบบฟอร์มตาม QR\nหนังสือ
+ รับ 873\nผู้รับผิดชอบ: คุณศิวร
+ ินทร์\nรายละเอียดเต็มดูในห
+ นังสือ e-Office
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: รายงานผลตรวจ
+ เฝ้าระวังกระเช้าของขวัญป
+ ีใหม่
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: รายงานผลตรวจเฝ
+ ้าระวังกระเช้าของขวัญปีใ
+ หม่
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270107-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[คุณศิวรินทร์] ปิดรับฟัง
+ ความเห็นร่างระเบียบ สธ. ว่
+ าด้วยการรับรองหมอพื้นบ้า
+ น
+DESCRIPTION:www.law.go.th · เปิด 9 ธ.ค. 69 – 7 ม.ค. 70\n
+ หนังสือรับ 897\nผู้รับผิดชอบ: 
+ คุณศิวรินทร์\nรายละเอียดเต
+ ็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ปิดรับฟังควา
+ มเห็นร่างระเบียบ สธ. ว่าด้
+ วยการรับรองหมอพื้นบ้าน
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ปิดรับฟังความเ
+ ห็นร่างระเบียบ สธ. ว่าด้วย
+ การรับรองหมอพื้นบ้าน
+END:VALARM
+END:VEVENT
+END:VCALENDAR

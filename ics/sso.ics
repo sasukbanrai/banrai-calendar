@@ -1,0 +1,261 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SSO Banrai//Letters calendar//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:งานตามหนังสือ สสอ.บ้าน
+ ไร่ — สสอ.บ้านไร่
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:t20261214-5@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่] พิธีรับพระร
+ าชทานเครื่องราชอิสริยาภร
+ ณ์ชั้นสายสะพาย ปี 2569
+DESCRIPTION:ลงทะเบียน 12.30 น. · ห้องประ
+ ชุมสุญาโณทัย ชั้น 9 อาคารเจ
+ ้าฟ้ามหาจักรีสิรินธร รพ.อุ
+ ทัยธานี · ผู้ว่าราชการจังห
+ วัดเป็นประธาน\nหนังสือรับ 86
+ 8\, 869\nผู้รับผิดชอบ: สสอ.บ้านไ
+ ร่\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART:20261214T053000Z
+DTEND:20261214T063000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: พิธีรับพระรา
+ ชทานเครื่องราชอิสริยาภรณ
+ ์ชั้นสายสะพาย ปี 2569
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: พิธีรับพร
+ ะราชทานเครื่องราชอิสริยา
+ ภรณ์ชั้นสายสะพาย ปี 2569
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261215-6@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + คุณนงลักษณ
+ ์ + จุฑามณี] สอบ OSCE อสพ. กลุ่ม A
+DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
+ รารถนา อาคารทองคำรักษาจัน
+ ทร์ รพ.ทัพทัน · อ.บ้านไร่: รพ.
+ บ้านไร่ 3 + สสอ. 2\nหนังสือรับ 866
+ \, 880\nผู้รับผิดชอบ: สสอ.บ้านไร
+ ่ + คุณนงลักษณ์ + จุฑามณี\nราย
+ ละเอียดเต็มดูในหนังสือ e-Offic
+ e
+DTSTART:20261215T013000Z
+DTEND:20261215T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: สอบ OSCE อสพ. กลุ
+ ่ม A
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: สอบ OSCE อสพ. 
+ กลุ่ม A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261209-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่] ประชุมเชิงป
+ ฏิบัติการการดำเนินงานตาม
+ นโยบาย และแผนงานสาธารณสุข 
+ ปี 2570
+DESCRIPTION:เลื่อนจาก 9 ธ.ค. · 08.30–14.00 น. ·
+  ห้องประชุมสุญาโณทัย ชั้น 9 
+ อาคารเจ้าฟ้ามหาจักรีสิริ
+ นธร รพ.อุทัยธานี · สสอ. หรือผ
+ ู้แทน · วันเดียวกับประชุม DM/
+ HT 13.30 น. (จุฑามณี)\nหนังสือรับ 843\
+ , 858\nผู้รับผิดชอบ: สสอ.บ้านไร
+ ่\nรายละเอียดเต็มดูในหนังส
+ ือ e-Office
+DTSTART:20261222T013000Z
+DTEND:20261222T070000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมเชิงปฏ
+ ิบัติการการดำเนินงานตามน
+ โยบาย และแผนงานสาธารณสุข ป
+ ี 2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมเชิ
+ งปฏิบัติการการดำเนินงานต
+ ามนโยบาย และแผนงานสาธารณส
+ ุข ปี 2570
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261222-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + จุฑามณี] ประ
+ ชุมคณะกรรมการพัฒนาระบบบร
+ ิการสุขภาพด้านเบาหวานและ
+ ความดันโลหิตสูง จ.อุทัยธาน
+ ี ครั้งที่ 1/2570
+DESCRIPTION:13.30–16.30 น. · ห้องประชุมบรม 
+ ชั้น 2 สสจ. · สสอ. หรือผู้แทน (
+ จุฑามณี)\nหนังสือรับ 830\nผู้ร
+ ับผิดชอบ: สสอ.บ้านไร่ + จุฑา
+ มณี\nรายละเอียดเต็มดูในหนั
+ งสือ e-Office
+DTSTART:20261222T063000Z
+DTEND:20261222T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมคณะกรร
+ มการพัฒนาระบบบริการสุขภา
+ พด้านเบาหวานและความดันโล
+ หิตสูง จ.อุทัยธานี ครั้งที
+ ่ 1/2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
+ กรรมการพัฒนาระบบบริการสุ
+ ขภาพด้านเบาหวานและความดั
+ นโลหิตสูง จ.อุทัยธานี ครั้
+ งที่ 1/2570
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261224-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา] หน่วย
+ แพทย์เคลื่อนที่ พอ.สว. จ.อุท
+ ัยธานี ณ รร.บ้านหินงามสามั
+ คคี ต.หนองบ่มกล้วย
+DESCRIPTION:พร้อมกัน 07.30 น. · ผู้ว่ารา
+ ชการจังหวัดเป็นประธาน 10.00 น.
+  · ม.6 ต.หนองบ่มกล้วย อ.บ้านไร
+ ่\nหนังสือรับ 864\nผู้รับผิดชอ
+ บ: สสอ.บ้านไร่ + พัฒนา\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
+DTSTART:20261224T003000Z
+DTEND:20261224T013000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: หน่วยแพทย์เค
+ ลื่อนที่ พอ.สว. จ.อุทัยธานี 
+ ณ รร.บ้านหินงามสามัคคี ต.หน
+ องบ่มกล้วย
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: หน่วยแพทย
+ ์เคลื่อนที่ พอ.สว. จ.อุทัยธา
+ นี ณ รร.บ้านหินงามสามัคคี ต.
+ หนองบ่มกล้วย
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261224-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา + วิวร
+ รธน์] ประชุมคณะทำงานโครงกา
+ ร TO BE NUMBER ONE จ.อุทัยธานี
+DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
+ ชนก ชั้น 2 สสจ. · เช้าวันเดีย
+ วกันมี พอ.สว. ที่ ต.หนองบ่มก
+ ล้วย\nหนังสือรับ 885\nผู้รับผิ
+ ดชอบ: สสอ.บ้านไร่ + พัฒนา + วิ
+ วรรธน์\nรายละเอียดเต็มดูใน
+ หนังสือ e-Office
+DTSTART:20261224T063000Z
+DTEND:20261224T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมคณะทำง
+ านโครงการ TO BE NUMBER ONE จ.อุทัยธาน
+ ี
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
+ ทำงานโครงการ TO BE NUMBER ONE จ.อุทัย
+ ธานี
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261225-3@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่] ประชุมคณะกร
+ รมการวางแผนและประเมินผล (ก
+ วป.) ครั้งที่ 12/2569
+DESCRIPTION:13.30 น. · ห้องประชุมมหาชนก 
+ ชั้น 2 สสจ. · สสอ.\nหนังสือรับ 87
+ 1\nผู้รับผิดชอบ: สสอ.บ้านไร่\n
+ รายละเอียดเต็มดูในหนังสื
+ อ e-Office
+DTSTART:20261225T063000Z
+DTEND:20261225T073000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมคณะกรร
+ มการวางแผนและประเมินผล (กว
+ ป.) ครั้งที่ 12/2569
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
+ กรรมการวางแผนและประเมินผ
+ ล (กวป.) ครั้งที่ 12/2569
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270122-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา] รับนิ
+ เทศงานสาธารณสุขผสมผสาน จ.อ
+ ุทัยธานี รอบ 1
+DESCRIPTION:09.00 น. ห้องประชุม รพ.บ้าน
+ ไร่ (นำเสนอ CUP 09.00–10.00 · แลกเปลี
+ ่ยน 10.00–12.00) · 13.00–16.30 น. ลงนิเทศ ร
+ พ.สต. อย่างน้อย 1 แห่ง ตามที่ 
+ นพ.สสจ.เลือก\nหนังสือรับ 899\nผ
+ ู้รับผิดชอบ: สสอ.บ้านไร่ + พ
+ ัฒนา\nรายละเอียดเต็มดูในหน
+ ังสือ e-Office
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: รับนิเทศงานส
+ าธารณสุขผสมผสาน จ.อุทัยธาน
+ ี รอบ 1
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: รับนิเทศง
+ านสาธารณสุขผสมผสาน จ.อุทัย
+ ธานี รอบ 1
+END:VALARM
+END:VEVENT
+END:VCALENDAR

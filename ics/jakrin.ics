@@ -1,0 +1,555 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SSO Banrai//Letters calendar//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:งานตามหนังสือ สสอ.บ้าน
+ ไร่ — จักริน
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:t20261208-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ตอบรับประชุมทบท
+ วนการรายงานข้อมูลวัคซีน เ
+ ขต 3
+DESCRIPTION:ประชุม 11 ธ.ค. ผ่าน Zoom\nหนัง
+ สือรับ 802\nผู้รับผิดชอบ: จักร
+ ิน\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ ทบทวนการรายงานข้อมูลวัคซ
+ ีน เขต 3
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมทบ
+ ทวนการรายงานข้อมูลวัคซีน 
+ เขต 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261208-3@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] รพ.บ้านไร่รับวัค
+ ซีนไข้หวัดใหญ่ GC FLU 1\,610 โดส
+DESCRIPTION:ฉีดฟรี (เด็ก 6 เดือนขึ้น
+ ไป/กลุ่มเปราะบาง/ประชาชนทั
+ ่วไป/แรงงานต่างด้าว) ให้เส
+ ร็จภายใน 30 ธ.ค. 69\nหนังสือรับ 83
+ 1\nผู้รับผิดชอบ: จักริน\nรายล
+ ะเอียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: รพ.บ้านไร่รับ
+ วัคซีนไข้หวัดใหญ่ GC FLU 1\,610 โด
+ ส
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: รพ.บ้านไร่รับวั
+ คซีนไข้หวัดใหญ่ GC FLU 1\,610 โดส
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261208-5@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ตอบรับประชุมสื่
+ อสารความเสี่ยง JEE/IHR เขต 3 (14 ธ.ค
+ .)
+DESCRIPTION:แบบตอบรับตามสิ่งที่ส่
+ งมาด้วย 2 · ผู้ประสานงานจัง
+ หวัด (ชื่อดูในหนังสือ)\nหนัง
+ สือรับ 851\nผู้รับผิดชอบ: จักร
+ ิน\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ สื่อสารความเสี่ยง JEE/IHR เขต 3 (1
+ 4 ธ.ค.)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมสื
+ ่อสารความเสี่ยง JEE/IHR เขต 3 (14 ธ.
+ ค.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261211-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ประชุมทบทวนการร
+ ายงานข้อมูลการให้บริการว
+ ัคซีน พื้นที่นำร่อง เขต 3 (Zoom)
+DESCRIPTION:09.00–16.00 น. · Zoom 986 3360 9345 รหัส ดูใ
+ นหนังสือ\nหนังสือรับ 802\nผู้ร
+ ับผิดชอบ: จักริน\nรายละเอีย
+ ดเต็มดูในหนังสือ e-Office
+DTSTART:20261211T020000Z
+DTEND:20261211T090000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมทบทวนก
+ ารรายงานข้อมูลการให้บริก
+ ารวัคซีน พื้นที่นำร่อง เขต
+  3 (Zoom)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมทบท
+ วนการรายงานข้อมูลการให้บ
+ ริการวัคซีน พื้นที่นำร่อง 
+ เขต 3 (Zoom)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261214-4@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ประชุมพัฒนากลไก
+ สื่อสารความเสี่ยงโรคและภ
+ ัยสุขภาพ JEE/IHR 2005 เขต 3
+DESCRIPTION:08.30–16.30 น. · ห้อง Meeting 2 โรงแรม
+  42C เดอะชิค นครสวรรค์ · ผู้จั
+ ดเบิกค่าเดินทาง/เบี้ยเลี้
+ ยง\nหนังสือรับ 851\nผู้รับผิดช
+ อบ: จักริน\nรายละเอียดเต็มด
+ ูในหนังสือ e-Office
+DTSTART:20261214T013000Z
+DTEND:20261214T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมพัฒนาก
+ ลไกสื่อสารความเสี่ยงโรคแ
+ ละภัยสุขภาพ JEE/IHR 2005 เขต 3
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมพัฒ
+ นากลไกสื่อสารความเสี่ยงโ
+ รคและภัยสุขภาพ JEE/IHR 2005 เขต 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261216-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ตอบรับประชุมขยา
+ ยพื้นที่ปลอดโรคพิษสุนัขบ
+ ้า เขต 3 (QR)
+DESCRIPTION:ประชุม 23 ธ.ค. 69\nหนังสือรั
+ บ 840\nผู้รับผิดชอบ: จักริน\nรา
+ ยละเอียดเต็มดูในหนังสือ e-Of
+ fice
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ ขยายพื้นที่ปลอดโรคพิษสุน
+ ัขบ้า เขต 3 (QR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมขย
+ ายพื้นที่ปลอดโรคพิษสุนัข
+ บ้า เขต 3 (QR)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261218-4@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ตอบรับประชุมทีม
+ สอบสวนโรคจากการประกอบอาช
+ ีพและสิ่งแวดล้อม (QR)
+DESCRIPTION:ประชุม 21 ธ.ค. 69\nหนังสือรั
+ บ 849\, 850\nผู้รับผิดชอบ: จักริน\n
+ รายละเอียดเต็มดูในหนังสื
+ อ e-Office
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ ทีมสอบสวนโรคจากการประกอบ
+ อาชีพและสิ่งแวดล้อม (QR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมที
+ มสอบสวนโรคจากการประกอบอา
+ ชีพและสิ่งแวดล้อม (QR)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261221-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ประชุมพัฒนาศักย
+ ภาพทีมสอบสวนโรคจากการประ
+ กอบอาชีพและโรคจากสิ่งแวด
+ ล้อม
+DESCRIPTION:08.30–16.30 น. · ห้องประชุมมหา
+ ชนก สสจ.\nหนังสือรับ 849\, 850\nผู้
+ รับผิดชอบ: จักริน\nรายละเอี
+ ยดเต็มดูในหนังสือ e-Office
+DTSTART:20261221T013000Z
+DTEND:20261221T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมพัฒนาศ
+ ักยภาพทีมสอบสวนโรคจากการ
+ ประกอบอาชีพและโรคจากสิ่ง
+ แวดล้อม
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมพัฒ
+ นาศักยภาพทีมสอบสวนโรคจาก
+ การประกอบอาชีพและโรคจากส
+ ิ่งแวดล้อม
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261221-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] รายงานผลเยี่ยมก
+ ลุ่มเปราะบาง PM 2.5 (ทุกวันจัน
+ ทร์)
+DESCRIPTION:รพ.สต./อสม. เยี่ยมกลุ่มเ
+ ปราะบาง 5 กลุ่ม · รายงานทางล
+ ิงก์ระบบรายงาน PM 2.5 สสจ. · ทำต
+ ่อเนื่องทุกวันจันทร์\nหนัง
+ สือรับ 883\nผู้รับผิดชอบ: จักร
+ ิน\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: รายงานผลเยี่
+ ยมกลุ่มเปราะบาง PM 2.5 (ทุกวัน
+ จันทร์)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: รายงานผลเยี่ยม
+ กลุ่มเปราะบาง PM 2.5 (ทุกวันจั
+ นทร์)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261223-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ประชุมขับเคลื่อ
+ นการขยายพื้นที่ปลอดโรคพิ
+ ษสุนัขบ้า เขตสุขภาพที่ 3
+DESCRIPTION:08.30–16.30 น. · ห้องประชุมมหา
+ ชนก ชั้น 2 สสจ. · เบิกค่าเดิน
+ ทางต้นสังกัด\nหนังสือรับ 840\n
+ ผู้รับผิดชอบ: จักริน\nรายละ
+ เอียดเต็มดูในหนังสือ e-Office
+DTSTART:20261223T013000Z
+DTEND:20261223T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมขับเคล
+ ื่อนการขยายพื้นที่ปลอดโร
+ คพิษสุนัขบ้า เขตสุขภาพที่ 
+ 3
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมขับ
+ เคลื่อนการขยายพื้นที่ปลอ
+ ดโรคพิษสุนัขบ้า เขตสุขภาพ
+ ที่ 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261230-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] รพ.สต. ส่งรายงานส
+ ำรวจความรู้ประชาชนเรื่อง
+ พิษสุนัขบ้าให้ สสอ.
+DESCRIPTION:อย่างน้อย 20 คน/หน่วยบริ
+ การ · สสอ.ส่ง สสจ. 15 ม.ค. 70\nหนัง
+ สือรับ 820\nผู้รับผิดชอบ: จักร
+ ิน\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: รพ.สต. ส่งรายง
+ านสำรวจความรู้ประชาชนเรื
+ ่องพิษสุนัขบ้าให้ สสอ.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: รพ.สต. ส่งรายงาน
+ สำรวจความรู้ประชาชนเรื่อ
+ งพิษสุนัขบ้าให้ สสอ.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261230-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ครบกำหนดฉีดวัคซ
+ ีนไข้หวัดใหญ่ GC FLU
+DESCRIPTION:รหัสวัคซีน 815 / ICD10 Z25.1 · ส่ง
+ ข้อมูล HDC\, MOPH Claim\, MOPH PHR\nหนังสือร
+ ับ 831\nผู้รับผิดชอบ: จักริน\nร
+ ายละเอียดเต็มดูในหนังสือ e
+ -Office
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ครบกำหนดฉีดว
+ ัคซีนไข้หวัดใหญ่ GC FLU
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ครบกำหนดฉีดวัค
+ ซีนไข้หวัดใหญ่ GC FLU
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261231-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ปิดลงทะเบียนโรง
+ งานปลอดโรคไข้เลือดออก ปีง
+ บ 2570
+DESCRIPTION:มอบจักริน · ประชาสัมพั
+ นธ์โรงงาน/สถานประกอบการใน
+ พื้นที่\nหนังสือรับ 704\nผู้รั
+ บผิดชอบ: จักริน\nรายละเอียด
+ เต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ปิดลงทะเบียน
+ โรงงานปลอดโรคไข้เลือดออก 
+ ปีงบ 2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ปิดลงทะเบียนโร
+ งงานปลอดโรคไข้เลือดออก ปี
+ งบ 2570
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261231-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ปิดรับสมัครโรงเ
+ รียนปลอดโรคไข้เลือดออก ปี
+ งบ 2570
+DESCRIPTION:สมัครออนไลน์ทาง QR ท้าย
+ หนังสือ\nหนังสือรับ 817\nผู้รั
+ บผิดชอบ: จักริน\nรายละเอียด
+ เต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ปิดรับสมัครโ
+ รงเรียนปลอดโรคไข้เลือดออ
+ ก ปีงบ 2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ปิดรับสมัครโรง
+ เรียนปลอดโรคไข้เลือดออก ป
+ ีงบ 2570
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270104-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ตอบรับประชุมพัฒ
+ นาศักยภาพผู้ดูแลระบบบำบั
+ ดน้ำเสีย (QR)
+DESCRIPTION:ประชุม 6–8 ม.ค. 70\nหนังสือร
+ ับ 896\nผู้รับผิดชอบ: จักริน\nร
+ ายละเอียดเต็มดูในหนังสือ e
+ -Office
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ พัฒนาศักยภาพผู้ดูแลระบบบ
+ ำบัดน้ำเสีย (QR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมพั
+ ฒนาศักยภาพผู้ดูแลระบบบำบ
+ ัดน้ำเสีย (QR)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270106-2@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] ประชุมเชิงปฏิบั
+ ติการพัฒนาศักยภาพผู้ดูแล
+ ระบบบำบัดน้ำเสีย (6–8 ม.ค.)
+DESCRIPTION:08.30–16.30 น. · 6 ม.ค. ห้องประชุม
+ มหาชนก สสจ. · ต่อที่ รพ.บ้านไ
+ ร่ หนองฉาง สว่างอารมณ์ ห้ว
+ ยคต\nหนังสือรับ 896\nผู้รับผิด
+ ชอบ: จักริน\nรายละเอียดเต็ม
+ ดูในหนังสือ e-Office
+DTSTART:20270106T013000Z
+DTEND:20270106T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมเชิงปฏ
+ ิบัติการพัฒนาศักยภาพผู้ด
+ ูแลระบบบำบัดน้ำเสีย (6–8 ม.ค.)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมเชิ
+ งปฏิบัติการพัฒนาศักยภาพผ
+ ู้ดูแลระบบบำบัดน้ำเสีย (6–8 
+ ม.ค.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270106-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] หน่วยบริการส่งแ
+ บบรายงานผลฉีดวัคซีน GC FLU ให้
+  สสอ.
+DESCRIPTION:หนังสือรับ 831\nผู้รับผิด
+ ชอบ: จักริน\nรายละเอียดเต็ม
+ ดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: หน่วยบริการส
+ ่งแบบรายงานผลฉีดวัคซีน GC FLU 
+ ให้ สสอ.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: หน่วยบริการส่ง
+ แบบรายงานผลฉีดวัคซีน GC FLU ให
+ ้ สสอ.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270108-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] สสอ.ส่งแบบรายงาน
+ ผลฉีดวัคซีน GC FLU ให้ สสจ. (กลุ
+ ่มงานควบคุมโรคติดต่อ)
+DESCRIPTION:หนังสือรับ 831\nผู้รับผิด
+ ชอบ: จักริน\nรายละเอียดเต็ม
+ ดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: สสอ.ส่งแบบราย
+ งานผลฉีดวัคซีน GC FLU ให้ สสจ. (
+ กลุ่มงานควบคุมโรคติดต่อ)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: สสอ.ส่งแบบรายงา
+ นผลฉีดวัคซีน GC FLU ให้ สสจ. (กล
+ ุ่มงานควบคุมโรคติดต่อ)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270115-1@ssobanrai.uthai
+DTSTAMP:20261218T071948Z
+SUMMARY:[จักริน] สสอ.ส่งรายงานสำร
+ วจความรู้ประชาชนเรื่องพิ
+ ษสุนัขบ้าให้ สสจ.
+DESCRIPTION:เตรียมประเมินรับรองพื
+ ้นที่ปลอดโรคพิษสุนัขบ้า อ.
+ บ้านไร่ ปี 2570\nหนังสือรับ 820\nผ
+ ู้รับผิดชอบ: จักริน\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: สสอ.ส่งรายงาน
+ สำรวจความรู้ประชาชนเรื่อ
+ งพิษสุนัขบ้าให้ สสจ.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: สสอ.ส่งรายงานสำ
+ รวจความรู้ประชาชนเรื่องพ
+ ิษสุนัขบ้าให้ สสจ.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
