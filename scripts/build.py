@@ -6,8 +6,8 @@ HERE = pathlib.Path(__file__).resolve().parent.parent
 TZ = dt.timezone(dt.timedelta(hours=7))
 PEOPLE = [  # คีย์, ชื่อที่ใช้ค้นหา, ชื่อแสดง
     ('sso', 'สสอ.บ้านไร่', 'สสอ.บ้านไร่'), ('pattana', 'พัฒนา', 'พัฒนา'),
-    ('nongluck', 'นงลักษณ์', 'คุณนงลักษณ์'), ('jakrin', 'จักริน', 'จักริน'),
-    ('juthamanee', 'จุฑามณี', 'จุฑามณี'), ('siwarin', 'ศิวรินทร์', 'คุณศิวรินทร์'),
+    ('nongluck', 'นงลักษณ์', 'นงลักษณ์'), ('jakrin', 'จักริน', 'จักริน'),
+    ('juthamanee', 'จุฑามณี', 'จุฑามณี'), ('siwarin', 'ศิวรินทร์', 'ศิวรินทร์'),
     ('wiwat', 'วิวรรธน์', 'วิวรรธน์')]
 FULL = {k: f for k, _, f in PEOPLE}
 SECRET = re.compile(r'(Password|Passcode|passcode|password|รหัสผ่าน|รหัส)\s*[:：]?\s*[0-9A-Za-z]{3,}')
@@ -37,6 +37,7 @@ def sanitize(n):
     n = PERSON.sub('(ชื่อดูในหนังสือ)', n)
     n = PHONE.sub('(เบอร์ดูในหนังสือ)', n)
     n = EMAIL.sub('(อีเมลดูในหนังสือ)', n)
+    n = re.sub(r'คุณ(?=นงลักษณ์|ศิวรินทร์)', '', n)  # ไม่ใช้คำว่า "คุณ" นำหน้าชื่อเจ้าหน้าที่
     return re.sub(r'^\s*หนังสือรับ\s*[\d ,]+\s*·?\s*', '', n).strip(' ·')
 
 def load(path):

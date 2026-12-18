@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261208-2@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ตอบรับประชุมทบท
  วนการรายงานข้อมูลวัคซีน เ
  ขต 3
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261208-3@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] รพ.บ้านไร่รับวัค
  ซีนไข้หวัดใหญ่ GC FLU 1\,610 โดส
 DESCRIPTION:ฉีดฟรี (เด็ก 6 เดือนขึ้น
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261208-5@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ตอบรับประชุมสื่
  อสารความเสี่ยง JEE/IHR เขต 3 (14 ธ.ค
  .)
@@ -96,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ประชุมทบทวนการร
  ายงานข้อมูลการให้บริการว
  ัคซีน พื้นที่นำร่อง เขต 3 (Zoom)
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-4@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ประชุมพัฒนากลไก
  สื่อสารความเสี่ยงโรคและภ
  ัยสุขภาพ JEE/IHR 2005 เขต 3
@@ -154,7 +154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261216-2@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ตอบรับประชุมขยา
  ยพื้นที่ปลอดโรคพิษสุนัขบ
  ้า เขต 3 (QR)
@@ -182,7 +182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-4@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ตอบรับประชุมทีม
  สอบสวนโรคจากการประกอบอาช
  ีพและสิ่งแวดล้อม (QR)
@@ -210,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ประชุมพัฒนาศักย
  ภาพทีมสอบสวนโรคจากการประ
  กอบอาชีพและโรคจากสิ่งแวด
@@ -240,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-2@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] รายงานผลเยี่ยมก
  ลุ่มเปราะบาง PM 2.5 (ทุกวันจัน
  ทร์)
@@ -271,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261223-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ประชุมขับเคลื่อ
  นการขยายพื้นที่ปลอดโรคพิ
  ษสุนัขบ้า เขตสุขภาพที่ 3
@@ -301,7 +301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261230-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] รพ.สต. ส่งรายงานส
  ำรวจความรู้ประชาชนเรื่อง
  พิษสุนัขบ้าให้ สสอ.
@@ -330,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261230-2@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ครบกำหนดฉีดวัคซ
  ีนไข้หวัดใหญ่ GC FLU
 DESCRIPTION:รหัสวัคซีน 815 / ICD10 Z25.1 · ส่ง
@@ -356,7 +356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ปิดลงทะเบียนโรง
  งานปลอดโรคไข้เลือดออก ปีง
  บ 2570
@@ -385,7 +385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-2@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ปิดรับสมัครโรงเ
  รียนปลอดโรคไข้เลือดออก ปี
  งบ 2570
@@ -413,7 +413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270104-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ตอบรับประชุมพัฒ
  นาศักยภาพผู้ดูแลระบบบำบั
  ดน้ำเสีย (QR)
@@ -441,7 +441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270106-2@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] ประชุมเชิงปฏิบั
  ติการพัฒนาศักยภาพผู้ดูแล
  ระบบบำบัดน้ำเสีย (6–8 ม.ค.)
@@ -471,7 +471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270106-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] หน่วยบริการส่งแ
  บบรายงานผลฉีดวัคซีน GC FLU ให้
   สสอ.
@@ -498,7 +498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270108-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] สสอ.ส่งแบบรายงาน
  ผลฉีดวัคซีน GC FLU ให้ สสจ. (กลุ
  ่มงานควบคุมโรคติดต่อ)
@@ -525,7 +525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270115-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จักริน] สสอ.ส่งรายงานสำร
  วจความรู้ประชาชนเรื่องพิ
  ษสุนัขบ้าให้ สสจ.

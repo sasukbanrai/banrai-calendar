@@ -4,20 +4,20 @@ PRODID:-//SSO Banrai//Letters calendar//TH
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:งานตามหนังสือ สสอ.บ้าน
- ไร่ — คุณนงลักษณ์
+ ไร่ — นงลักษณ์
 X-WR-TIMEZONE:Asia/Bangkok
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261201-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
-SUMMARY:[คุณนงลักษณ์] Refresher Care Manager เข
- ต 3 (onsite)
+DTSTAMP:20261218T084137Z
+SUMMARY:[นงลักษณ์] Refresher Care Manager เขต 3 (onsi
+ te)
 DESCRIPTION:(เกี่ยวเนื่อง 683) · ห้อง Gran
- d Ballroom · มอบคุณนงลักษณ์แจ้ง CM\n
- หนังสือรับ 722\nผู้รับผิดชอบ: 
- คุณนงลักษณ์\nรายละเอียดเต็
- มดูในหนังสือ e-Office
+ d Ballroom · มอบนงลักษณ์แจ้ง CM\nหนั
+ งสือรับ 722\nผู้รับผิดชอบ: นงล
+ ักษณ์\nรายละเอียดเต็มดูในห
+ นังสือ e-Office
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -35,17 +35,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
-SUMMARY:[สสอ.บ้านไร่ + คุณนงลักษณ
- ์ + จุฑามณี] สอบ OSCE อสพ. กลุ่ม A
+DTSTAMP:20261218T084137Z
+SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
+ ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
  รารถนา อาคารทองคำรักษาจัน
  ทร์ รพ.ทัพทัน · อ.บ้านไร่: รพ.
  บ้านไร่ 3 + สสอ. 2\nหนังสือรับ 866
  \, 880\nผู้รับผิดชอบ: สสอ.บ้านไร
- ่ + คุณนงลักษณ์ + จุฑามณี\nราย
- ละเอียดเต็มดูในหนังสือ e-Offic
- e
+ ่ + นงลักษณ์ + จุฑามณี\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
 DTSTART:20261215T013000Z
 DTEND:20261215T093000Z
 BEGIN:VALARM
@@ -63,15 +62,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-6@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
-SUMMARY:[คุณนงลักษณ์] ประชุมชี้แ
- จงตัวชี้วัดผู้สูงอายุเสี
- ่ยงได้รับการดูแล / DMS Care Tools (Faceboo
- k Live)
+DTSTAMP:20261218T084137Z
+SUMMARY:[นงลักษณ์] ประชุมชี้แจงต
+ ัวชี้วัดผู้สูงอายุเสี่ยง
+ ได้รับการดูแล / DMS Care Tools (Facebook Live)
 DESCRIPTION:09.00–12.00 น. · เพจ Institute of Geriatric Medicine
  \, DMS\, MOPH\, Thailand\nหนังสือรับ 895\nผู้ร
- ับผิดชอบ: คุณนงลักษณ์\nรายล
- ะเอียดเต็มดูในหนังสือ e-Office
+ ับผิดชอบ: นงลักษณ์\nรายละเอ
+ ียดเต็มดูในหนังสือ e-Office
 DTSTART:20261218T020000Z
 DTEND:20261218T050000Z
 BEGIN:VALARM
@@ -93,15 +91,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-4@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
-SUMMARY:[คุณนงลักษณ์] ปิดรับสมัค
- รองค์กรสาวไทยแก้มแดงต้นแ
- บบ ปี 2570
+DTSTAMP:20261218T084137Z
+SUMMARY:[นงลักษณ์] ปิดรับสมัครอง
+ ค์กรสาวไทยแก้มแดงต้นแบบ ป
+ ี 2570
 DESCRIPTION:สมัครทาง QR · ร่วมกิจกรร
  มได้ถึง 15 ก.ค. 70\nหนังสือรับ 842\n
- ผู้รับผิดชอบ: คุณนงลักษณ์\n
- รายละเอียดเต็มดูในหนังสื
- อ e-Office
+ ผู้รับผิดชอบ: นงลักษณ์\nราย
+ ละเอียดเต็มดูในหนังสือ e-Offic
+ e
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261202-2@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
  ยภาพคนพิการและผู้ดูแล (Hybrid\, 
  Webex)
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จุฑามณี] ลงทะเบียนประชุ
  ม D-RTI plus เขต 3 (QR)
 DESCRIPTION:ประชุมจริงวันพฤหัสที่
@@ -64,17 +64,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
-SUMMARY:[สสอ.บ้านไร่ + คุณนงลักษณ
- ์ + จุฑามณี] สอบ OSCE อสพ. กลุ่ม A
+DTSTAMP:20261218T084137Z
+SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
+ ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
  รารถนา อาคารทองคำรักษาจัน
  ทร์ รพ.ทัพทัน · อ.บ้านไร่: รพ.
  บ้านไร่ 3 + สสอ. 2\nหนังสือรับ 866
  \, 880\nผู้รับผิดชอบ: สสอ.บ้านไร
- ่ + คุณนงลักษณ์ + จุฑามณี\nราย
- ละเอียดเต็มดูในหนังสือ e-Offic
- e
+ ่ + นงลักษณ์ + จุฑามณี\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
 DTSTART:20261215T013000Z
 DTEND:20261215T093000Z
 BEGIN:VALARM
@@ -92,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261217-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
  ยภาพเครือข่ายป้องกันการบ
  าดเจ็บจากอุบัติเหตุทางถน
@@ -125,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-3@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จุฑามณี] ตอบรับประชุมคณ
  ะกรรมการ DM/HT จังหวัด ครั้งที
  ่ 1/2570 (QR)
@@ -153,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[สสอ.บ้านไร่ + จุฑามณี] ประ
  ชุมคณะกรรมการพัฒนาระบบบร
  ิการสุขภาพด้านเบาหวานและ
@@ -188,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261225-1@ssobanrai.uthai
-DTSTAMP:20261218T071948Z
+DTSTAMP:20261218T084137Z
 SUMMARY:[จุฑามณี] ตอบแบบสำรวจข้อ
  มูลเจ้าหน้าที่ สสอ. และพนั
  กงานขับรถยนต์ (QR ไฟล์ MFD)
