@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261202-1@ssobanrai.uthai
-DTSTAMP:20261218T084920Z
+DTSTAMP:20261218T093121Z
 SUMMARY:[วิวรรธน์] ประชุมชี้แจงก
  ารดำเนินงานสุขภาพจิตและย
  าเสพติด เขต 3 ปี 2570 (Zoom)
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-3@ssobanrai.uthai
-DTSTAMP:20261218T084920Z
+DTSTAMP:20261218T093121Z
 SUMMARY:[วิวรรธน์] ส่งแบบตอบรับป
  ระชุมคณะทำงาน TO BE NUMBER ONE (24 ธ.ค.)
 DESCRIPTION:(อีเมลดูในหนังสือ)\nหนั
@@ -62,15 +62,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-4@ssobanrai.uthai
-DTSTAMP:20261218T084920Z
-SUMMARY:[พัฒนา + วิวรรธน์] ประชุมช
- ี้แจงแนวทางควบคุมการบริโ
- ภคผลิตภัณฑ์ยาสูบ เขต 3 (Webex)
+DTSTAMP:20261218T093121Z
+SUMMARY:[วิวรรธน์] ประชุมชี้แจงแ
+ นวทางควบคุมการบริโภคผลิต
+ ภัณฑ์ยาสูบ เขต 3 (Webex)
 DESCRIPTION:Meeting number 2554 336 2381 · Password ดูในหนั
  งสือ · เวลาดูตามระเบียบวาร
  ะ\nหนังสือรับ 888\nผู้รับผิดชอ
- บ: พัฒนา + วิวรรธน์\nรายละเอี
- ยดเต็มดูในหนังสือ e-Office
+ บ: วิวรรธน์\nรายละเอียดเต็ม
+ ดูในหนังสือ e-Office
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-2@ssobanrai.uthai
-DTSTAMP:20261218T084920Z
+DTSTAMP:20261218T093121Z
 SUMMARY:[วิวรรธน์] ประชุมคณะทำงา
  นโครงการ TO BE NUMBER ONE จ.อุทัยธานี
 DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
