@@ -9,8 +9,148 @@ X-WR-TIMEZONE:Asia/Bangkok
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:t20261120-4@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[นงลักษณ์] ตอบรับประชุม Age
+ -Friendly Community (QR)
+DESCRIPTION:สสอ./รพ.สต. 2 คน · ประชุม 23 พ
+ .ย.\nหนังสือรับ 754\nผู้รับผิดช
+ อบ: นงลักษณ์\nรายละเอียดเต็
+ มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม 
+ Age-Friendly Community (QR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุม Age-Fr
+ iendly Community (QR)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261123-2@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[นงลักษณ์] ประชุมขับเคลื
+ ่อนพื้นที่ต้นแบบชุมชนที่
+ เป็นมิตรต่อผู้สูงอายุ (Age-Frien
+ dly Community)
+DESCRIPTION:08.30–16.00 น. ห้องประชุมมหาช
+ นก ชั้น 2 สสจ. · ศูนย์อนามัยท
+ ี่ 3 · เบี้ยเลี้ยง/พาหนะ เบิก
+ ต้นสังกัด\nหนังสือรับ 754\nผู้
+ รับผิดชอบ: นงลักษณ์\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
+DTSTART:20261123T013000Z
+DTEND:20261123T090000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมขับเคล
+ ื่อนพื้นที่ต้นแบบชุมชนที
+ ่เป็นมิตรต่อผู้สูงอายุ (Age-Fr
+ iendly Community)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมขับ
+ เคลื่อนพื้นที่ต้นแบบชุมช
+ นที่เป็นมิตรต่อผู้สูงอาย
+ ุ (Age-Friendly Community)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261126-4@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[นงลักษณ์] ประชุมยกระดับ
+ มหัศจรรย์ 2\,500 วัน (Facebook Live) 26–27 พ.
+ ย.
+DESCRIPTION:กรมอนามัย · มีแบบตอบรั
+ บแนบ\nหนังสือรับ 774\nผู้รับผิ
+ ดชอบ: นงลักษณ์\nรายละเอียดเ
+ ต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ประชุมยกระดั
+ บมหัศจรรย์ 2\,500 วัน (Facebook Live) 26–27 
+ พ.ย.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ประชุมยกระดับม
+ หัศจรรย์ 2\,500 วัน (Facebook Live) 26–27 พ.ย.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261130-1@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[นงลักษณ์] ปิดรับสมัครอบ
+ รมดูแลสุขภาพผู้สูงอายุ กร
+ มการแพทย์ (อบรม 6–8 ม.ค. 70)
+DESCRIPTION:สมัครทาง QR · มอบนงลักษณ
+ ์\nหนังสือรับ 709\nผู้รับผิดชอ
+ บ: นงลักษณ์\nรายละเอียดเต็ม
+ ดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ปิดรับสมัครอ
+ บรมดูแลสุขภาพผู้สูงอายุ ก
+ รมการแพทย์ (อบรม 6–8 ม.ค. 70)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ปิดรับสมัครอบร
+ มดูแลสุขภาพผู้สูงอายุ กรม
+ การแพทย์ (อบรม 6–8 ม.ค. 70)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261130-5@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[นงลักษณ์] ประชุม WCC และโร
+ งเรียนพ่อแม่แบบผสมผสาน (Facebo
+ ok Live) 30 พ.ย.–1 ธ.ค.
+DESCRIPTION:ลงทะเบียนตามกำหนดการแ
+ ต่ละวัน\nหนังสือรับ 773\nผู้รั
+ บผิดชอบ: นงลักษณ์\nรายละเอี
+ ยดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ประชุม WCC และโ
+ รงเรียนพ่อแม่แบบผสมผสาน (Fac
+ ebook Live) 30 พ.ย.–1 ธ.ค.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ประชุม WCC และโรง
+ เรียนพ่อแม่แบบผสมผสาน (Facebook 
+ Live) 30 พ.ย.–1 ธ.ค.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261201-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[นงลักษณ์] Refresher Care Manager เขต 3 (onsi
  te)
 DESCRIPTION:(เกี่ยวเนื่อง 683) · ห้อง Gran
@@ -35,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
  ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
@@ -62,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-6@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[นงลักษณ์] ประชุมชี้แจงต
  ัวชี้วัดผู้สูงอายุเสี่ยง
  ได้รับการดูแล / DMS Care Tools (Facebook Live)
@@ -91,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-4@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[นงลักษณ์] ปิดรับสมัครอง
  ค์กรสาวไทยแก้มแดงต้นแบบ ป
  ี 2570

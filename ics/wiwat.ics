@@ -9,15 +9,41 @@ X-WR-TIMEZONE:Asia/Bangkok
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:t20261202-1@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[วิวรรธน์] ประชุมชี้แจงก
+ ารดำเนินงานสุขภาพจิตและย
+ าเสพติด เขต 3 ปี 2570 (Zoom)
+DESCRIPTION:08.30–16.30 น. · Zoom 757 275 2796 รหัส ดูใ
+ นหนังสือ\nหนังสือรับ 778\nผู้ร
+ ับผิดชอบ: วิวรรธน์\nรายละเอ
+ ียดเต็มดูในหนังสือ e-Office
+DTSTART:20261202T013000Z
+DTEND:20261202T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมชี้แจง
+ การดำเนินงานสุขภาพจิตและ
+ ยาเสพติด เขต 3 ปี 2570 (Zoom)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมชี้
+ แจงการดำเนินงานสุขภาพจิต
+ และยาเสพติด เขต 3 ปี 2570 (Zoom)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261221-3@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
-SUMMARY:[พัฒนา + วิวรรธน์] ส่งแบบต
- อบรับประชุมคณะทำงาน TO BE NUMBER ONE
-  (24 ธ.ค.)
+DTSTAMP:20261218T084920Z
+SUMMARY:[วิวรรธน์] ส่งแบบตอบรับป
+ ระชุมคณะทำงาน TO BE NUMBER ONE (24 ธ.ค.)
 DESCRIPTION:(อีเมลดูในหนังสือ)\nหนั
- งสือรับ 885\nผู้รับผิดชอบ: พัฒ
- นา + วิวรรธน์\nรายละเอียดเต็
- มดูในหนังสือ e-Office
+ งสือรับ 885\nผู้รับผิดชอบ: วิว
+ รรธน์\nรายละเอียดเต็มดูในห
+ นังสือ e-Office
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -36,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-4@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[พัฒนา + วิวรรธน์] ประชุมช
  ี้แจงแนวทางควบคุมการบริโ
  ภคผลิตภัณฑ์ยาสูบ เขต 3 (Webex)
@@ -65,17 +91,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
-SUMMARY:[สสอ.บ้านไร่ + พัฒนา + วิวร
- รธน์] ประชุมคณะทำงานโครงกา
- ร TO BE NUMBER ONE จ.อุทัยธานี
+DTSTAMP:20261218T084920Z
+SUMMARY:[วิวรรธน์] ประชุมคณะทำงา
+ นโครงการ TO BE NUMBER ONE จ.อุทัยธานี
 DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
  ชนก ชั้น 2 สสจ. · เช้าวันเดีย
  วกันมี พอ.สว. ที่ ต.หนองบ่มก
  ล้วย\nหนังสือรับ 885\nผู้รับผิ
- ดชอบ: สสอ.บ้านไร่ + พัฒนา + วิ
- วรรธน์\nรายละเอียดเต็มดูใน
- หนังสือ e-Office
+ ดชอบ: วิวรรธน์\nรายละเอียดเ
+ ต็มดูในหนังสือ e-Office
 DTSTART:20261224T063000Z
 DTEND:20261224T093000Z
 BEGIN:VALARM

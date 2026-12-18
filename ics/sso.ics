@@ -9,8 +9,41 @@ X-WR-TIMEZONE:Asia/Bangkok
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:t20261120-3@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[สสอ.บ้านไร่] ลงทะเบียนปร
+ ะชุมเครือข่าย NCD และปัจจัยเ
+ สี่ยง เขต 3 (QR)
+DESCRIPTION:สคร.3 · มอบจุฑามณี · ประช
+ ุม 27 พ.ย. 42C นครสวรรค์ · ตอบรับ N
+ ATI Together (หนังสือรับ 734) ภายในวัน
+ เดียวกัน · แจ้ง รพ.สต.หนองจอ
+ ก เข้ารับรางวัลชุมชนปลอดบ
+ ุหรี่ต้นแบบ\nหนังสือรับ 734\nผ
+ ู้รับผิดชอบ: สสอ.บ้านไร่\nรา
+ ยละเอียดเต็มดูในหนังสือ e-Of
+ fice
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ลงทะเบียนประ
+ ชุมเครือข่าย NCD และปัจจัยเส
+ ี่ยง เขต 3 (QR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ลงทะเบียนประชุ
+ มเครือข่าย NCD และปัจจัยเสี่
+ ยง เขต 3 (QR)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261214-5@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่] พิธีรับพระร
  าชทานเครื่องราชอิสริยาภร
  ณ์ชั้นสายสะพาย ปี 2569
@@ -41,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
  ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
@@ -68,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261209-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่] ประชุมเชิงป
  ฏิบัติการการดำเนินงานตาม
  นโยบาย และแผนงานสาธารณสุข 
@@ -103,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่ + จุฑามณี] ประ
  ชุมคณะกรรมการพัฒนาระบบบร
  ิการสุขภาพด้านเบาหวานและ
@@ -138,7 +171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] หน่วย
  แพทย์เคลื่อนที่ พอ.สว. จ.อุท
  ัยธานี ณ รร.บ้านหินงามสามั
@@ -169,38 +202,8 @@ DESCRIPTION:อีก 1 ชั่วโมง: หน่วยแพทย
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t20261224-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
-SUMMARY:[สสอ.บ้านไร่ + พัฒนา + วิวร
- รธน์] ประชุมคณะทำงานโครงกา
- ร TO BE NUMBER ONE จ.อุทัยธานี
-DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
- ชนก ชั้น 2 สสจ. · เช้าวันเดีย
- วกันมี พอ.สว. ที่ ต.หนองบ่มก
- ล้วย\nหนังสือรับ 885\nผู้รับผิ
- ดชอบ: สสอ.บ้านไร่ + พัฒนา + วิ
- วรรธน์\nรายละเอียดเต็มดูใน
- หนังสือ e-Office
-DTSTART:20261224T063000Z
-DTEND:20261224T093000Z
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:พรุ่งนี้: ประชุมคณะทำง
- านโครงการ TO BE NUMBER ONE จ.อุทัยธาน
- ี
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
- ทำงานโครงการ TO BE NUMBER ONE จ.อุทัย
- ธานี
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:t20261225-3@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่] ประชุมคณะกร
  รมการวางแผนและประเมินผล (ก
  วป.) ครั้งที่ 12/2569
@@ -228,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270122-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] รับนิ
  เทศงานสาธารณสุขผสมผสาน จ.อ
  ุทัยธานี รอบ 1

@@ -9,8 +9,120 @@ X-WR-TIMEZONE:Asia/Bangkok
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:t20261123-1@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[จักริน] ตอบรับประชุมใช้
+ งานระบบสุขาภิบาลอาหาร (Foodhandl
+ er)
+DESCRIPTION:ศูนย์อนามัยที่ 3 · ผู้ปร
+ ะสาน (ชื่อดูในหนังสือ)\nหนัง
+ สือรับ 743\nผู้รับผิดชอบ: จักร
+ ิน\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ตอบรับประชุม
+ ใช้งานระบบสุขาภิบาลอาหาร (
+ Foodhandler)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ตอบรับประชุมใช
+ ้งานระบบสุขาภิบาลอาหาร (Foodha
+ ndler)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261123-4@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[จักริน] ส่งแบบสำรวจความ
+ ต้องการวัคซีนไข้หวัดใหญ่ G
+ C FLU (วันนี้)
+DESCRIPTION:ส่งกลุ่มงานควบคุมโรคต
+ ิดต่อ สสจ. ภายใน 23 พ.ย. 69 · ฉีดฟ
+ รีคนละ 1 เข็ม\nหนังสือรับ 769\nผ
+ ู้รับผิดชอบ: จักริน\nรายละเ
+ อียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ส่งแบบสำรวจค
+ วามต้องการวัคซีนไข้หวัดใ
+ หญ่ GC FLU (วันนี้)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ส่งแบบสำรวจควา
+ มต้องการวัคซีนไข้หวัดใหญ
+ ่ GC FLU (วันนี้)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261124-1@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[จักริน] ประชุมเชิงปฏิบั
+ ติการใช้งานระบบ Foodhandler (Video Conferenc
+ e)
+DESCRIPTION:08.30–16.30 น. · ผู้รับผิดชอบง
+ านสุขาภิบาลอาหาร สสอ./รพ.สต.
+ \nหนังสือรับ 743\nผู้รับผิดชอบ
+ : จักริน\nรายละเอียดเต็มดูใ
+ นหนังสือ e-Office
+DTSTART:20261124T013000Z
+DTEND:20261124T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมเชิงปฏ
+ ิบัติการใช้งานระบบ Foodhandler (Video 
+ Conference)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมเชิ
+ งปฏิบัติการใช้งานระบบ Foodhandle
+ r (Video Conference)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261126-2@ssobanrai.uthai
+DTSTAMP:20261218T084920Z
+SUMMARY:[จักริน] ประชุมหารือขยาย
+ การใช้โปรแกรม M-EBS 26–27 พ.ย.
+DESCRIPTION:ห้องประชุมมหาชนก ชั้น 2
+  สสจ. · 09.00–16.30 น. · ตอบรับ https://shorturl-d
+ dc.moph.go.th/5XLOD\nหนังสือรับ 752\nผู้รั
+ บผิดชอบ: จักริน\nรายละเอียด
+ เต็มดูในหนังสือ e-Office
+DTSTART:20261126T020000Z
+DTEND:20261126T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมหารือข
+ ยายการใช้โปรแกรม M-EBS 26–27 พ.ย.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมหาร
+ ือขยายการใช้โปรแกรม M-EBS 26–27 
+ พ.ย.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261208-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ตอบรับประชุมทบท
  วนการรายงานข้อมูลวัคซีน เ
  ขต 3
@@ -38,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261208-3@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] รพ.บ้านไร่รับวัค
  ซีนไข้หวัดใหญ่ GC FLU 1\,610 โดส
 DESCRIPTION:ฉีดฟรี (เด็ก 6 เดือนขึ้น
@@ -66,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261208-5@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ตอบรับประชุมสื่
  อสารความเสี่ยง JEE/IHR เขต 3 (14 ธ.ค
  .)
@@ -96,7 +208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ประชุมทบทวนการร
  ายงานข้อมูลการให้บริการว
  ัคซีน พื้นที่นำร่อง เขต 3 (Zoom)
@@ -125,7 +237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-4@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ประชุมพัฒนากลไก
  สื่อสารความเสี่ยงโรคและภ
  ัยสุขภาพ JEE/IHR 2005 เขต 3
@@ -154,7 +266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261216-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ตอบรับประชุมขยา
  ยพื้นที่ปลอดโรคพิษสุนัขบ
  ้า เขต 3 (QR)
@@ -182,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-4@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ตอบรับประชุมทีม
  สอบสวนโรคจากการประกอบอาช
  ีพและสิ่งแวดล้อม (QR)
@@ -210,7 +322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ประชุมพัฒนาศักย
  ภาพทีมสอบสวนโรคจากการประ
  กอบอาชีพและโรคจากสิ่งแวด
@@ -240,7 +352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] รายงานผลเยี่ยมก
  ลุ่มเปราะบาง PM 2.5 (ทุกวันจัน
  ทร์)
@@ -271,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261223-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ประชุมขับเคลื่อ
  นการขยายพื้นที่ปลอดโรคพิ
  ษสุนัขบ้า เขตสุขภาพที่ 3
@@ -301,7 +413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261230-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] รพ.สต. ส่งรายงานส
  ำรวจความรู้ประชาชนเรื่อง
  พิษสุนัขบ้าให้ สสอ.
@@ -330,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261230-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ครบกำหนดฉีดวัคซ
  ีนไข้หวัดใหญ่ GC FLU
 DESCRIPTION:รหัสวัคซีน 815 / ICD10 Z25.1 · ส่ง
@@ -356,7 +468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ปิดลงทะเบียนโรง
  งานปลอดโรคไข้เลือดออก ปีง
  บ 2570
@@ -385,7 +497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ปิดรับสมัครโรงเ
  รียนปลอดโรคไข้เลือดออก ปี
  งบ 2570
@@ -413,7 +525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270104-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ตอบรับประชุมพัฒ
  นาศักยภาพผู้ดูแลระบบบำบั
  ดน้ำเสีย (QR)
@@ -441,7 +553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270106-2@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] ประชุมเชิงปฏิบั
  ติการพัฒนาศักยภาพผู้ดูแล
  ระบบบำบัดน้ำเสีย (6–8 ม.ค.)
@@ -471,7 +583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270106-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] หน่วยบริการส่งแ
  บบรายงานผลฉีดวัคซีน GC FLU ให้
   สสอ.
@@ -498,7 +610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270108-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] สสอ.ส่งแบบรายงาน
  ผลฉีดวัคซีน GC FLU ให้ สสจ. (กลุ
  ่มงานควบคุมโรคติดต่อ)
@@ -525,7 +637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270115-1@ssobanrai.uthai
-DTSTAMP:20261218T084137Z
+DTSTAMP:20261218T084920Z
 SUMMARY:[จักริน] สสอ.ส่งรายงานสำร
  วจความรู้ประชาชนเรื่องพิ
  ษสุนัขบ้าให้ สสจ.

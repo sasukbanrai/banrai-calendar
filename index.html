@@ -56,6 +56,7 @@ main{background:var(--bg);border-inline:1px solid var(--line);min-height:60vh}
   <div class="bar">
     <label for="who">แสดงงานของ</label>
     <select class="sel" id="who"></select>
+    <span class="pend" id="pend"></span>
   </div>
   <div class="legend" id="legend"></div>
   <div class="tabs" role="tablist">
@@ -80,6 +81,12 @@ main{background:var(--bg);border-inline:1px solid var(--line);min-height:60vh}
 .ent .m b{font-weight:600;color:var(--c)}
 .ent .n{font-size:14px;color:var(--mute);margin-top:2px;overflow-wrap:anywhere}
 .ent.done h3{text-decoration:line-through;color:var(--mute)}
+.ack{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:6px;font-size:14px}
+.ack .ok{color:#1d6b3a;font-weight:600}
+.ack .no{color:#9a5b00}
+.ackb{min-height:40px;padding:0 14px;border:1px solid var(--band);background:var(--band);color:#fff;border-radius:4px;cursor:pointer;font-weight:600}
+.ackb:disabled{opacity:.6;cursor:default}
+.pend{font-size:14px;color:#9a5b00;font-weight:600}
 .empty{padding:36px 0;text-align:center;color:var(--mute)}
 .more{display:block;margin:18px auto 4px;min-height:44px;padding:0 20px;border:1px solid var(--band);background:#fff;color:var(--band);border-radius:4px;cursor:pointer;font-weight:600}
 @media (max-width:560px){.day{grid-template-columns:64px minmax(0,1fr)}.dblock b{font-size:28px}.ent{grid-template-columns:1fr;gap:0;padding-left:10px}.ent .t{font-weight:600;color:var(--ink)}}
@@ -159,6 +166,28 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   const name=k=>(P.find(p=>p.k===k)||{}).f||k;
   const col=t=>'var(--p-'+(known(t.who[0])?t.who[0]:'pattana')+')';
   let items=[],who='all',span=30,view='list';
+  let ackUrl='', acks={};
+  const akey=(id,k)=>id+'|'+k;
+  try{ const m=JSON.parse(localStorage.getItem('staffcal-acks')||'{}'); if(m&&typeof m==='object') acks=m; }catch(e){}
+  const saveLocal=()=>{ try{ localStorage.setItem('staffcal-acks',JSON.stringify(acks)); }catch(e){} };
+  const tstr=iso=>{ const d=new Date(iso); return isNaN(d)?'':d.toLocaleDateString('th-TH',{day:'numeric',month:'short'})+' '+pad(d.getHours())+'.'+pad(d.getMinutes())+' น.'; };
+  function ackHtml(t){
+    if(!ackUrl||t.done) return '';
+    const ks=t.who.filter(known); if(!ks.length) return '';
+    let h=ks.map(k=>{ const a=acks[akey(t.id,k)]; return a?'<span class="ok">✓ '+esc(name(k))+' รับทราบแล้ว '+esc(tstr(a))+'</span>':'<span class="no">'+esc(name(k))+' ยังไม่กดรับทราบ</span>'; }).join('');
+    if(who!=='all'&&ks.includes(who)&&!acks[akey(t.id,who)]) h+='<button type="button" class="ackb" data-ack="'+esc(t.id)+'">กดรับทราบ</button>';
+    return '<div class="ack">'+h+'</div>';
+  }
+  function drawPend(){
+    if(!ackUrl||who==='all'){ $('pend').textContent=''; return; }
+    const today=iso(new Date());
+    const n=items.filter(t=>!t.done&&t.date>=today&&t.who.includes(who)&&!acks[akey(t.id,who)]).length;
+    $('pend').textContent=n?'ยังไม่กดรับทราบ '+n+' งาน':'รับทราบครบทุกงานแล้ว';
+  }
+  async function loadAcks(){
+    if(!ackUrl) return;
+    try{ const j=await (await fetch(ackUrl,{cache:'no-store'})).json(); if(j&&Array.isArray(j.acks)){ const m={}; j.acks.forEach(a=>{ if(a&&a.id&&a.who) m[akey(String(a.id),String(a.who))]=String(a.at||''); }); acks=Object.assign({},acks,m); saveLocal(); draw(); } }catch(e){}
+  }
   const t0=new Date(); let sel=iso(t0), mon=new Date(t0.getFullYear(),t0.getMonth(),1);
   try{const w=localStorage.getItem('staffcal-who'); if(w==='all'||known(w)) who=w;}catch(e){}
 
@@ -171,7 +200,7 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
     return '<div class="ent'+(t.done?' done':'')+'" style="--c:'+col(t)+'"><div class="t">'+esc(t.time?t.time.replace(':','.')+' น.':'ทั้งวัน')+'</div><div>'+
       '<h3>'+esc(t.title)+'</h3>'+
       '<div class="m">ผู้รับผิดชอบ: <b>'+esc(t.who.filter(known).map(name).join(', ')||'-')+'</b>'+(t.rec?' · หนังสือรับที่ '+esc(t.rec):'')+(t.done?' · เสร็จแล้ว':'')+'</div>'+
-      (t.note?'<div class="n">'+esc(t.note)+'</div>':'')+'</div></div>';
+      (t.note?'<div class="n">'+esc(t.note)+'</div>':'')+ackHtml(t)+'</div></div>';
   }
   function dayRow(date,list){
     const d=D(date), today=iso(new Date());
@@ -208,7 +237,7 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
     const u=ICS+(who==='all'?'all':who)+'.ics';
     $('icsUrl').textContent=u; $('webcal').href=u.replace(/^https:/,'webcal:'); $('sWho').textContent=who==='all'?'ทุกคน':name(who);
   }
-  function draw(){ if(view==='list') drawList(); else drawMonth(); drawSub(); }
+  function draw(){ if(view==='list') drawList(); else drawMonth(); drawSub(); drawPend(); }
   function setView(v){ view=v; $('vList').hidden=v!=='list'; $('vMonth').hidden=v!=='month'; $('tList').setAttribute('aria-selected',String(v==='list')); $('tMonth').setAttribute('aria-selected',String(v==='month')); draw(); }
 
   $('who').addEventListener('change',e=>{who=e.target.value; try{localStorage.setItem('staffcal-who',who);}catch(err){} draw();});
@@ -218,6 +247,15 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   $('mPrev').onclick=()=>{mon=new Date(mon.getFullYear(),mon.getMonth()-1,1); drawMonth();};
   $('mNext').onclick=()=>{mon=new Date(mon.getFullYear(),mon.getMonth()+1,1); drawMonth();};
   $('mToday').onclick=()=>{const t=new Date(); mon=new Date(t.getFullYear(),t.getMonth(),1); sel=iso(t); drawMonth();};
+  document.querySelector('main').addEventListener('click',async e=>{
+    const b=e.target.closest('button[data-ack]'); if(!b||!ackUrl||who==='all') return;
+    const t=items.find(x=>x.id===b.dataset.ack); if(!t) return;
+    b.disabled=true; b.textContent='กำลังบันทึก…';
+    try{
+      await fetch(ackUrl,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({id:t.id,who,date:t.date,title:t.title})});
+      acks[akey(t.id,who)]=new Date().toISOString(); saveLocal(); draw(); setTimeout(loadAcks,2500);
+    }catch(err){ b.disabled=false; b.textContent='บันทึกไม่สำเร็จ ลองอีกครั้ง'; }
+  });
   $('copyUrl').addEventListener('click',async()=>{
     try{ await navigator.clipboard.writeText($('icsUrl').textContent); $('cMsg').textContent='คัดลอกลิงก์แล้ว'; }
     catch(e){ const r=document.createRange(); r.selectNodeContents($('icsUrl')); const s=getSelection(); s.removeAllRanges(); s.addRange(r); $('cMsg').textContent='เลือกลิงก์ไว้แล้ว กดค้างเพื่อคัดลอก'; }
@@ -229,6 +267,7 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
     const m=/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(String(j.updated||''));
     $('upd').textContent=m?'ข้อมูล ณ '+new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString('th-TH',{day:'numeric',month:'long',year:'numeric'})+' เวลา '+m[4]+'.'+m[5]+' น.':'';
     draw();
+    fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(c=>{ const u=String((c&&c.ackUrl)||''); if(/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u)){ ackUrl=u; draw(); loadAcks(); } }).catch(()=>{});
   }).catch(()=>{$('upd').textContent='โหลดข้อมูลไม่สำเร็จ'; $('list').innerHTML='<div class="empty">โหลดข้อมูลไม่สำเร็จ ลองเปิดใหม่อีกครั้ง</div>';});
 }
 </script>
