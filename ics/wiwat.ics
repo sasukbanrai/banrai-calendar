@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261202-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[วิวรรธน์] ประชุมชี้แจงก
  ารดำเนินงานสุขภาพจิตและย
  าเสพติด เขต 3 ปี 2570 (Zoom)
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-3@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[วิวรรธน์] ส่งแบบตอบรับป
  ระชุมคณะทำงาน TO BE NUMBER ONE (24 ธ.ค.)
 DESCRIPTION:(อีเมลดูในหนังสือ)\nหนั
@@ -62,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-4@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[วิวรรธน์] ประชุมชี้แจงแ
  นวทางควบคุมการบริโภคผลิต
  ภัณฑ์ยาสูบ เขต 3 (Webex)
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[วิวรรธน์] ประชุมคณะทำงา
  นโครงการ TO BE NUMBER ONE จ.อุทัยธานี
 DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
@@ -115,6 +115,41 @@ TRIGGER:-PT1H
 DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
  ทำงานโครงการ TO BE NUMBER ONE จ.อุทัย
  ธานี
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261228-3@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
+ กษณ์ + จักริน + จุฑามณี + ศิวร
+ ินทร์ + วิวรรธน์] เริ่มแต่งเ
+ ครื่องแบบข้าราชการทุกวัน
+ จันทร์ (ทุกคน)
+DESCRIPTION:ตามหนังสือจังหวัดอุทั
+ ยธานี · หรือเครื่องแบบตามป
+ ระเภทบุคลากร · ทุกวันจันทร
+ ์ตั้งแต่ 28 ธ.ค. 69 เป็นต้นไป\nห
+ นังสือรับ 923\nผู้รับผิดชอบ: ส
+ สอ.บ้านไร่ + พัฒนา + นงลักษณ์ 
+ + จักริน + จุฑามณี + ศิวรินทร์
+  + วิวรรธน์\nรายละเอียดเต็มด
+ ูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: เริ่มแต่งเคร
+ ื่องแบบข้าราชการทุกวันจั
+ นทร์ (ทุกคน)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: เริ่มแต่งเครื่
+ องแบบข้าราชการทุกวันจันท
+ ร์ (ทุกคน)
 END:VALARM
 END:VEVENT
 END:VCALENDAR

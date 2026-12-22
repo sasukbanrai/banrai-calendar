@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261124-4@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ตอบรับประชุมเต
  รียมคัดกรองมะเร็งเต้านม/น
  รีเวช (QR)
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261126-3@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ประชุมเตรียมคว
  ามพร้อมคัดกรองมะเร็งเต้า
  นมและมะเร็งนรีเวช (มูลนิธิ
@@ -69,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-6@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ตอบรับประชุมพั
  ฒนาศักยภาพคนพิการและผู้ด
  ูแล (QR)
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261202-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
  ยภาพคนพิการและผู้ดูแล (Hybrid\, 
  Webex)
@@ -124,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ลงทะเบียนประชุ
  ม D-RTI plus เขต 3 (QR)
 DESCRIPTION:ประชุมจริงวันพฤหัสที่
@@ -151,7 +151,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
  ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
@@ -178,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261217-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
  ยภาพเครือข่ายป้องกันการบ
  าดเจ็บจากอุบัติเหตุทางถน
@@ -211,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-3@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ตอบรับประชุมคณ
  ะกรรมการ DM/HT จังหวัด ครั้งที
  ่ 1/2570 (QR)
@@ -239,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[สสอ.บ้านไร่ + จุฑามณี] ประ
  ชุมคณะกรรมการพัฒนาระบบบร
  ิการสุขภาพด้านเบาหวานและ
@@ -273,8 +273,38 @@ DESCRIPTION:อีก 1 ชั่วโมง: ประชุมคณะ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20261223-3@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[จุฑามณี] ส่งสิ่งของสนับ
+ สนุนงานวันคนพิการสากล (ถ้า
+ สนับสนุน)
+DESCRIPTION:ส่งกลุ่มงานควบคุมโรคไ
+ ม่ติดต่อ สสจ. · งาน 25 ธ.ค. 69 อาค
+ ารโดม ทต.หาดทนง · แบบตอบรับ
+ ในหนังสือ\nหนังสือรับ 913\nผู้
+ รับผิดชอบ: จุฑามณี\nรายละเอ
+ ียดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ส่งสิ่งของสน
+ ับสนุนงานวันคนพิการสากล (ถ
+ ้าสนับสนุน)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ส่งสิ่งของสนับ
+ สนุนงานวันคนพิการสากล (ถ้า
+ สนับสนุน)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261225-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[จุฑามณี] ตอบแบบสำรวจข้อ
  มูลเจ้าหน้าที่ สสอ. และพนั
  กงานขับรถยนต์ (QR ไฟล์ MFD)
@@ -297,6 +327,41 @@ TRIGGER:PT8H
 DESCRIPTION:วันนี้: ตอบแบบสำรวจข้อ
  มูลเจ้าหน้าที่ สสอ. และพนั
  กงานขับรถยนต์ (QR ไฟล์ MFD)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261228-3@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
+ กษณ์ + จักริน + จุฑามณี + ศิวร
+ ินทร์ + วิวรรธน์] เริ่มแต่งเ
+ ครื่องแบบข้าราชการทุกวัน
+ จันทร์ (ทุกคน)
+DESCRIPTION:ตามหนังสือจังหวัดอุทั
+ ยธานี · หรือเครื่องแบบตามป
+ ระเภทบุคลากร · ทุกวันจันทร
+ ์ตั้งแต่ 28 ธ.ค. 69 เป็นต้นไป\nห
+ นังสือรับ 923\nผู้รับผิดชอบ: ส
+ สอ.บ้านไร่ + พัฒนา + นงลักษณ์ 
+ + จักริน + จุฑามณี + ศิวรินทร์
+  + วิวรรธน์\nรายละเอียดเต็มด
+ ูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: เริ่มแต่งเคร
+ ื่องแบบข้าราชการทุกวันจั
+ นทร์ (ทุกคน)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: เริ่มแต่งเครื่
+ องแบบข้าราชการทุกวันจันท
+ ร์ (ทุกคน)
 END:VALARM
 END:VEVENT
 END:VCALENDAR

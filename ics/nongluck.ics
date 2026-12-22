@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261120-4@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] ตอบรับประชุม Age
  -Friendly Community (QR)
 DESCRIPTION:สสอ./รพ.สต. 2 คน · ประชุม 23 พ
@@ -35,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261123-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] ประชุมขับเคลื
  ่อนพื้นที่ต้นแบบชุมชนที่
  เป็นมิตรต่อผู้สูงอายุ (Age-Frien
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261126-4@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] ประชุมยกระดับ
  มหัศจรรย์ 2\,500 วัน (Facebook Live) 26–27 พ.
  ย.
@@ -94,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] ปิดรับสมัครอบ
  รมดูแลสุขภาพผู้สูงอายุ กร
  มการแพทย์ (อบรม 6–8 ม.ค. 70)
@@ -122,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-5@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] ประชุม WCC และโร
  งเรียนพ่อแม่แบบผสมผสาน (Facebo
  ok Live) 30 พ.ย.–1 ธ.ค.
@@ -150,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261201-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] Refresher Care Manager เขต 3 (onsi
  te)
 DESCRIPTION:(เกี่ยวเนื่อง 683) · ห้อง Gran
@@ -175,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
  ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
@@ -202,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-6@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] ประชุมชี้แจงต
  ัวชี้วัดผู้สูงอายุเสี่ยง
  ได้รับการดูแล / DMS Care Tools (Facebook Live)
@@ -231,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] รับชมมหกรรมออ
  กกำลังกายส่งเสริมกิจกรรม
  ทางกาย สู่สูงวัยคุณภาพ (Facebook
@@ -262,8 +262,137 @@ DESCRIPTION:อีก 1 ชั่วโมง: รับชมมหกร
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20261228-2@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[นงลักษณ์] ประชุมชี้แจงก
+ ารดำเนินงานส่งเสริมสุขภา
+ พทุกกลุ่มวัย ปี 2570
+DESCRIPTION:08.30–16.30 น. · ห้องประชุมมหา
+ ชนก สสจ. · ตอบรับตาม QR\nหนังสื
+ อรับ 912\nผู้รับผิดชอบ: นงลักษ
+ ณ์\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART:20261228T013000Z
+DTEND:20261228T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมชี้แจง
+ การดำเนินงานส่งเสริมสุขภ
+ าพทุกกลุ่มวัย ปี 2570
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมชี้
+ แจงการดำเนินงานส่งเสริมส
+ ุขภาพทุกกลุ่มวัย ปี 2570
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261228-3@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
+ กษณ์ + จักริน + จุฑามณี + ศิวร
+ ินทร์ + วิวรรธน์] เริ่มแต่งเ
+ ครื่องแบบข้าราชการทุกวัน
+ จันทร์ (ทุกคน)
+DESCRIPTION:ตามหนังสือจังหวัดอุทั
+ ยธานี · หรือเครื่องแบบตามป
+ ระเภทบุคลากร · ทุกวันจันทร
+ ์ตั้งแต่ 28 ธ.ค. 69 เป็นต้นไป\nห
+ นังสือรับ 923\nผู้รับผิดชอบ: ส
+ สอ.บ้านไร่ + พัฒนา + นงลักษณ์ 
+ + จักริน + จุฑามณี + ศิวรินทร์
+  + วิวรรธน์\nรายละเอียดเต็มด
+ ูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: เริ่มแต่งเคร
+ ื่องแบบข้าราชการทุกวันจั
+ นทร์ (ทุกคน)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: เริ่มแต่งเครื่
+ องแบบข้าราชการทุกวันจันท
+ ร์ (ทุกคน)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261229-2@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[นงลักษณ์] ประชุมสรุปผลป
+ ระเมินความมีชีวิตชีวาของ
+ ผู้สูงอายุ (AAI) รอบ 1 อ.บ้านไร่
+DESCRIPTION:08.30–12.00 น. · ห้องประชุมชั้
+ น 3 ที่ว่าการอำเภอบ้านไร่ · 
+ เจ้าหน้าที่ 11 คนจาก รพ.สต.หน
+ องจอก บ้านใหม่โพธิ์งาม หนอ
+ งบ่มกล้วย เจ้าวัด บ้านบุ่ง
+  ห้วยแห้ง ห้วยพูล\nหนังสือร
+ ับ 914\nผู้รับผิดชอบ: นงลักษณ์
+ \nรายละเอียดเต็มดูในหนังสื
+ อ e-Office
+DTSTART:20261229T013000Z
+DTEND:20261229T050000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมสรุปผล
+ ประเมินความมีชีวิตชีวาขอ
+ งผู้สูงอายุ (AAI) รอบ 1 อ.บ้านไร
+ ่
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมสรุ
+ ปผลประเมินความมีชีวิตชีว
+ าของผู้สูงอายุ (AAI) รอบ 1 อ.บ้า
+ นไร่
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20261229-3@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[นงลักษณ์] ประชุมอนามัยแ
+ ม่และเด็ก ครั้งที่ 3 วัคซีน
+ ในหญิงตั้งครรภ์และเด็กปฐ
+ มวัย (Facebook Live)
+DESCRIPTION:13.30–15.00 น. · Facebook Live กรมอนามัย
+  · ผู้รับผิดชอบงานแม่และเด
+ ็ก รพ.สต. รับชมได้\nหนังสือร
+ ับ 911\nผู้รับผิดชอบ: นงลักษณ์
+ \nรายละเอียดเต็มดูในหนังสื
+ อ e-Office
+DTSTART:20261229T063000Z
+DTEND:20261229T080000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมอนามัย
+ แม่และเด็ก ครั้งที่ 3 วัคซี
+ นในหญิงตั้งครรภ์และเด็กป
+ ฐมวัย (Facebook Live)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมอนา
+ มัยแม่และเด็ก ครั้งที่ 3 วั
+ คซีนในหญิงตั้งครรภ์และเด
+ ็กปฐมวัย (Facebook Live)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261231-4@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[นงลักษณ์] ปิดรับสมัครอง
  ค์กรสาวไทยแก้มแดงต้นแบบ ป
  ี 2570

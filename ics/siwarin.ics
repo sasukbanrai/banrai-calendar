@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261124-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ร่วมทีม สสจ. เ
  ก็บตัวอย่างผลิตภัณฑ์สุขภ
  าพ บริษัท นูม่า (ไทยแลนด์) ต.
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-9@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ร่วมทีม สสจ. ต
  รวจสถานที่ขายผลิตภัณฑ์สม
  ุนไพร "บ้านไร่ เฮิร์บ" ต.บ้า
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261201-3@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ส่งเอกสารหมอ
  ไทยดีเด่นแห่งชาติ ปี 2570 ถึง 
  สสจ. (ถ้ามีผู้สมัคร)
@@ -103,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261205-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ตอบรับประชุม
  ตรวจสอบและระบุชนิดกัญชา (18 
  ธ.ค. Zoom)
@@ -132,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] บันทึกข้อมูล
  สำรวจรายการยาสมุนไพรและก
  ารจัดบริการยาปรุงเฉพาะรา
@@ -163,7 +163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-3@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ส่งข้อมูลการ
  จัดซื้อและการผลิตยาจากสม
  ุนไพร
@@ -192,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ปิดรับสมัครค
  ัดเลือกผลิตภัณฑ์สมุนไพรพ
  รีเมียม ปี 2570
@@ -220,7 +220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-2@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ประชุมเชิงปฏ
  ิบัติการตรวจสอบและระบุชน
  ิดกัญชา (Zoom)
@@ -247,7 +247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-3@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ประชุมสื่อสา
  รนโยบายสู่การปฏิบัติระดั
  บพื้นที่ ปี 2570 กรมการแพทย์แ
@@ -277,8 +277,43 @@ DESCRIPTION:อีก 1 ชั่วโมง: ประชุมสื่
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20261228-3@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
+ กษณ์ + จักริน + จุฑามณี + ศิวร
+ ินทร์ + วิวรรธน์] เริ่มแต่งเ
+ ครื่องแบบข้าราชการทุกวัน
+ จันทร์ (ทุกคน)
+DESCRIPTION:ตามหนังสือจังหวัดอุทั
+ ยธานี · หรือเครื่องแบบตามป
+ ระเภทบุคลากร · ทุกวันจันทร
+ ์ตั้งแต่ 28 ธ.ค. 69 เป็นต้นไป\nห
+ นังสือรับ 923\nผู้รับผิดชอบ: ส
+ สอ.บ้านไร่ + พัฒนา + นงลักษณ์ 
+ + จักริน + จุฑามณี + ศิวรินทร์
+  + วิวรรธน์\nรายละเอียดเต็มด
+ ูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: เริ่มแต่งเคร
+ ื่องแบบข้าราชการทุกวันจั
+ นทร์ (ทุกคน)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: เริ่มแต่งเครื่
+ องแบบข้าราชการทุกวันจันท
+ ร์ (ทุกคน)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261229-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] รายงานผลตรวจ
  เฝ้าระวังกระเช้าของขวัญป
  ีใหม่
@@ -308,7 +343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270107-1@ssobanrai.uthai
-DTSTAMP:20261221T045046Z
+DTSTAMP:20261222T100515Z
 SUMMARY:[ศิวรินทร์] ปิดรับฟังควา
  มเห็นร่างระเบียบ สธ. ว่าด้
  วยการรับรองหมอพื้นบ้าน
@@ -332,6 +367,37 @@ TRIGGER:PT8H
 DESCRIPTION:วันนี้: ปิดรับฟังความเ
  ห็นร่างระเบียบ สธ. ว่าด้วย
  การรับรองหมอพื้นบ้าน
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270111-2@ssobanrai.uthai
+DTSTAMP:20261222T100515Z
+SUMMARY:[ศิวรินทร์] ประชุมการใช้
+ น้ำมันกัญชาทางการแพทย์รั
+ กษาโรคนอนไม่หลับเรื้อรัง (
+ Zoom/Facebook Live)
+DESCRIPTION:08.50–16.30 น. · Zoom Meeting Number 935 1367 8049 · Pass
+ word ดูในหนังสือ · ลงทะเบียนต
+ าม QR\nหนังสือรับ 922\nผู้รับผิด
+ ชอบ: ศิวรินทร์\nรายละเอียดเ
+ ต็มดูในหนังสือ e-Office
+DTSTART:20270111T015000Z
+DTEND:20270111T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมการใช้
+ น้ำมันกัญชาทางการแพทย์รั
+ กษาโรคนอนไม่หลับเรื้อรัง (
+ Zoom/Facebook Live)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมการ
+ ใช้น้ำมันกัญชาทางการแพทย
+ ์รักษาโรคนอนไม่หลับเรื้อ
+ รัง (Zoom/Facebook Live)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
