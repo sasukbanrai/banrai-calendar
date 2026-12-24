@@ -38,6 +38,7 @@ def sanitize(n):
     n = PHONE.sub('(เบอร์ดูในหนังสือ)', n)
     n = EMAIL.sub('(อีเมลดูในหนังสือ)', n)
     n = re.sub(r'คุณ(?=นงลักษณ์|ศิวรินทร์)', '', n)  # ไม่ใช้คำว่า "คุณ" นำหน้าชื่อเจ้าหน้าที่
+    n = ' · '.join(p for p in n.split(' · ') if 'แชท' not in p)  # ตัดหมายเหตุภายใน
     return re.sub(r'^\s*หนังสือรับ\s*[\d ,]+\s*·?\s*', '', n).strip(' ·')
 
 def load(path):
