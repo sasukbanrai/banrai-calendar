@@ -50,7 +50,7 @@ def load(path):
     items = []
     for r in rows:
         t = r.get('data', {})
-        if not t.get('date') or 'หนังสือรับ' not in (t.get('note') or '') + (t.get('title') or ''): continue
+        if not t.get('date') or ('หนังสือรับ' not in (t.get('note') or '') + (t.get('title') or '') and not t.get('owners')): continue
         items.append({'id': r['id'], 'date': t['date'], 'time': t.get('time') or '', 'title': sanitize(clean(t.get('title') or '')),
                       'who': owners(t), 'rec': letters(t.get('note')), 'note': sanitize(t.get('note')),
                       'done': t.get('status') == 'done'})
