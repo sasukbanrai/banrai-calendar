@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261124-2@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ร่วมทีม สสจ. เ
  ก็บตัวอย่างผลิตภัณฑ์สุขภ
  าพ บริษัท นูม่า (ไทยแลนด์) ต.
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-9@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ร่วมทีม สสจ. ต
  รวจสถานที่ขายผลิตภัณฑ์สม
  ุนไพร "บ้านไร่ เฮิร์บ" ต.บ้า
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261201-3@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ส่งเอกสารหมอ
  ไทยดีเด่นแห่งชาติ ปี 2570 ถึง 
  สสจ. (ถ้ามีผู้สมัคร)
@@ -103,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261205-2@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ตอบรับประชุม
  ตรวจสอบและระบุชนิดกัญชา (18 
  ธ.ค. Zoom)
@@ -132,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-2@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] บันทึกข้อมูล
  สำรวจรายการยาสมุนไพรและก
  ารจัดบริการยาปรุงเฉพาะรา
@@ -163,7 +163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-3@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ส่งข้อมูลการ
  จัดซื้อและการผลิตยาจากสม
  ุนไพร
@@ -192,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-1@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ปิดรับสมัครค
  ัดเลือกผลิตภัณฑ์สมุนไพรพ
  รีเมียม ปี 2570
@@ -220,7 +220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-2@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ประชุมเชิงปฏ
  ิบัติการตรวจสอบและระบุชน
  ิดกัญชา (Zoom)
@@ -247,7 +247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-3@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ประชุมสื่อสา
  รนโยบายสู่การปฏิบัติระดั
  บพื้นที่ ปี 2570 กรมการแพทย์แ
@@ -278,7 +278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-3@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
  กษณ์ + จักริน + จุฑามณี + ศิวร
  ินทร์ + วิวรรธน์] เริ่มแต่งเ
@@ -313,7 +313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261229-1@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] รายงานผลตรวจ
  เฝ้าระวังกระเช้าของขวัญป
  ีใหม่
@@ -343,7 +343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270107-1@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ปิดรับฟังควา
  มเห็นร่างระเบียบ สธ. ว่าด้
  วยการรับรองหมอพื้นบ้าน
@@ -371,7 +371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270111-2@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[ศิวรินทร์] ประชุมการใช้
  น้ำมันกัญชาทางการแพทย์รั
  กษาโรคนอนไม่หลับเรื้อรัง (

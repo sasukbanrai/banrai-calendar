@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261120-3@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่] ลงทะเบียนปร
  ะชุมเครือข่าย NCD และปัจจัยเ
  สี่ยง เขต 3 (QR)
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-5@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่] พิธีรับพระร
  าชทานเครื่องราชอิสริยาภร
  ณ์ชั้นสายสะพาย ปี 2569
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
  ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-11@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่] ประชุมเชิงป
  ฏิบัติการพัฒนาบทบาท สสอ. ห
  ลังถ่ายโอน รพ.สต. เขต 1–3 (21–22 ธ
@@ -135,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261209-2@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่] ประชุมเชิงป
  ฏิบัติการการดำเนินงานตาม
  นโยบาย และแผนงานสาธารณสุข 
@@ -170,7 +170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-1@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + จุฑามณี] ประ
  ชุมคณะกรรมการพัฒนาระบบบร
  ิการสุขภาพด้านเบาหวานและ
@@ -205,7 +205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-1@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] หน่วย
  แพทย์เคลื่อนที่ พอ.สว. จ.อุท
  ัยธานี ณ รร.บ้านหินงามสามั
@@ -241,7 +241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261225-3@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] ประชุ
  มคณะกรรมการวางแผนและประเ
  มินผล (กวป.) ครั้งที่ 12/2569
@@ -269,7 +269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261225-5@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่] ประชุมคณะกร
  รมการบริหารทรัพยากรบุคคล (
  HRM) ครั้งที่ 12/2569
@@ -299,7 +299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-3@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
  กษณ์ + จักริน + จุฑามณี + ศิวร
  ินทร์ + วิวรรธน์] เริ่มแต่งเ
@@ -334,7 +334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-5@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] ปิดรั
  บสมัครอบรมผู้บริหารสาธาร
  ณสุขอำเภอระดับสูง รุ่น 5 (ถ้
@@ -370,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270107-2@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + จักริน] ประช
  ุมเชิงปฏิบัติการพัฒนาศัก
  ยภาพเครือข่ายการป้องกันค
@@ -404,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270122-1@ssobanrai.uthai
-DTSTAMP:20261224T103414Z
+DTSTAMP:20261224T103437Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] รับนิ
  เทศงานสาธารณสุขผสมผสาน จ.อ
  ุทัยธานี รอบ 1
