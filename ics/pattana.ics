@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261105-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งรายชื่อ Care Manager 1 ค
  น ลงทะเบียน Refresher CM + เข้า Line "RE CM 
  เขต 3 ปี 70"
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261106-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมติดตามภารก
  ิจรับเสด็จ TO BE NUMBER ONE (สสอ./ผู้แ
  ทน)
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261106-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ตอบรับประชุมสมุด
  บันทึกสุขภาพนักเรียน (QR ในก
  ำหนดการ)
@@ -96,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261109-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมชี้แจงการข
  ับเคลื่อนนโยบาย อสพ. สู่กา
  รปฏิบัติ (Webex)
@@ -124,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261109-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งคำของบลงทุน ปี
  งบ 2571 ถึงกลุ่มงานพัฒนายุทธ
  ศาสตร์ฯ สสจ. (ครบกำหนดวันนี
@@ -158,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261110-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งแบบตอบรับร่วม
  รับเสด็จ TO BE NUMBER ONE ถึง สสจ.
 DESCRIPTION:ด่วนที่สุด · กำหนดส่งภ
@@ -183,7 +183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261111-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] สอบถาม สสจ. วันประ
  ชุมหารืออบรม อสพ. กลุ่ม A/B (ห
  นังสือระบุ 6 พ.ย. 69)
@@ -213,7 +213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261111-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] สอบถาม สสจ. วันสอบ
  ภาคทฤษฎี อสพ. กลุ่ม B และเตร
  ียมการจัดสอบที่ห้องประชุ
@@ -246,7 +246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261112-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] รายงาน/อัปเดตช่อง
  โหว่ PHP ในระบบ CTAM+ (ทุกวันพฤหั
  สบดี)
@@ -277,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261113-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] วิทยากร/กรรมการสอ
  บซ่อม อสพ. Track B (พัฒนามีชื่อใ
  นกำหนดการ)
@@ -305,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261113-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ตอบรับประชุม กวป. 1
  1/2569 + ส่งวาระ/ไฟล์นำเสนอ และแ
  จ้งแก้ไขรายงาน กวป. 10/2569 (ถ้า
@@ -338,7 +338,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261116-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ร่วมรับเสด็จทูลก
  ระหม่อมหญิงอุบลรัตนราชกั
  ญญา โครงการ TO BE NUMBER ONE
@@ -367,7 +367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261116-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ตอบรับประชุมนมแม
  ่/พ.ร.บ.อาหารทารก สำหรับ อสม. 
  (ผู้รับผิดชอบงานแม่และเด็
@@ -398,7 +398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261117-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมชี้แจงสมุด
  บันทึกการตรวจสุขภาพนักเร
  ียน (Webex)
@@ -425,7 +425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261117-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] แจ้งแก้ไขรายงานป
  ระชุมคณะกรรมการบริหารทรั
  พยากรบุคคล 10/2569 (ถ้ามี)
@@ -454,7 +454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261118-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] เส้นตาย สป.สธ. รวบร
  วมข้อมูลชี้แจง สตง. (กรอก google
   sheet ข้อมูล รพ.สต./สสอ. ปีงบ 69 ให
@@ -485,7 +485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261119-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] หน่วยแพทย์เคลื่อ
  นที่ พอ.สว. ณ โรงเรียนวัดทัพ
  หมัน ม.3 ต.ทัพหลวง อ.บ้านไร่
@@ -519,7 +519,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261119-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมพิจารณาประ
  เมินผลงานวิชาการ ชำนาญการ 
  นักวิชาการสาธารณสุข (สสอ. เ
@@ -550,7 +550,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261119-5@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งรายชื่อ อสพ. ผู
  ้มีสิทธิค่าตอบแทน พ.ย. 69 ในร
  ะบบ Community Care (เลยกำหนด 18 พ.ย.)
@@ -580,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261120-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ยืนยันข้อมูล อสม. 
  ใน thaiphc.net และ e-Social welfare (ทุกวันที่
   20)
@@ -608,7 +608,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261123-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] อสพ. กลุ่ม B (Track B) ฝึก
  ปฏิบัติงานใน รพ.สต. 23–27 พ.ย.
 DESCRIPTION:รายชื่อผู้ฝึกและคู่มื
@@ -635,7 +635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261124-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งแบบ คศ.2 เสนอขอเ
  ครื่องราชฯ/เหรียญจักรพรรด
  ิมาลา ปี 2570 คืน สสจ.
@@ -664,7 +664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261125-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] สัมมนา Oral Health Service Plan ค
  รั้งที่ 1 (ระบบนัดหมายทันตก
  รรมหมอพร้อม)
@@ -692,7 +692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261125-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ตอบรับประชุมชี้แ
  จงงานสุขภาพจิตและยาเสพติ
  ด เขต 3 (QR)
@@ -720,7 +720,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261126-5@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] วิทยากร HLO "เล่าสู่
  กันฟัง" ประชุม Health Literacy เขต 3 (13.30
  –14.00 น.)
@@ -750,7 +750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261126-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมเชิงปฏิบัต
  ิการนมแม่และ พ.ร.บ.ควบคุมกา
  รส่งเสริมการตลาดอาหารทาร
@@ -783,7 +783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261127-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมปรับปรุงข้
  อมูลเข้าระบบคลาวด์กลาง รพ.
  สต. ระยะ 2 (Webex)
@@ -810,7 +810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261127-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมเชิงปฏิบัต
  ิการเครือข่ายโรคไม่ติดต่
  อและปัจจัยเสี่ยง เขต 3 (จุฑา
@@ -846,7 +846,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261127-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุม กวป. ครั้งท
  ี่ 11/2569
 DESCRIPTION:ห้องประชุมมหาชนก ชั้น 2
@@ -874,7 +874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] แจ้งพื้นที่เป้าห
  มายชุมชนสาธารณสุขมูลฐานอ
  ย่างยั่งยืน ปี 2570 (ตำบลละ 1 หม
@@ -910,7 +910,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมคณะกรรมการ
  พัฒนาบุคลากร สสจ. ครั้งที่ 8
  /2569 (ต่อจาก กวป.)
@@ -938,7 +938,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ขอ Token ระบบ Info.go.th และป
  รับปรุงข้อมูลจุดบริการ (สส
  อ. + รพ.สต.)
@@ -967,7 +967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-7@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมคณะกรรมการ
  บริหารทรัพยากรบุคคล (HRM) ครั
  ้งที่ 11/2569 (ต่อจาก กวป.)
@@ -997,7 +997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-8@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ตอบแบบสอบถามแพทย
  ์เวชศาสตร์ครอบครัวและทีม
  สหวิชาชีพ (สสอ. + รพ.สต.)
@@ -1024,7 +1024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261201-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมคณะกรรมการ
  บริหารและจัดหาระบบคอมพิว
  เตอร์ สสจ. ครั้งที่ 4/2569 (สสอ. เ
@@ -1055,7 +1055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261205-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ปิดรับฟังความคิด
  เห็นประกาศบริการสุขภาพปฐ
  มภูมิที่บุคคลมีสิทธิได้ร
@@ -1087,7 +1087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261209-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ปิดรับฟังความคิด
  เห็น (ร่าง) พ.ร.บ.สุขภาพดิจิท
  ัล ที่ law.go.th
@@ -1115,7 +1115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261209-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งบัญชีรายชื่อ อ
  สพ. กลุ่ม B เพิ่มเติม (รายฝึก
  ชดเชย/ตรวจหลักฐาน) ใน Community Care
@@ -1146,7 +1146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261209-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งรายชื่อทีมหน่
  วยพยาบาลเคลื่อนที่ พิธีถว
  ายดอกไม้จันทน์ 16 ธ.ค. (QR)
@@ -1175,7 +1175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261210-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ปิดรับสมัครสถาบั
  นพระบรมราชชนก ปีการศึกษา 257
  0 รอบที่ 1 Portfolio
@@ -1203,7 +1203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-6@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมชี้แจงแนวท
  างการฝึกปฏิบัติงานและการ
  บริหารจัดการ อสพ. กลุ่ม A
@@ -1233,7 +1233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งข้อมูลลูกจ้าง
  ชั่วคราว/จ้างเหมาบริการ (บ
  ุคคล) สำหรับระบบ HROPS
@@ -1262,7 +1262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-5@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งหนังสือคำของบ
  เช่ารถ ปีงบ 2571 ถึงกลุ่มงานพ
  ัฒนายุทธศาสตร์ สสจ.
@@ -1291,7 +1291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-7@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งรายชื่อผู้ร่ว
  มปฏิบัติงานหน่วยแพทย์เคล
  ื่อนที่ พอ.สว. (24 ธ.ค. อ.บ้านไร
@@ -1323,7 +1323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261211-8@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งแบบตอบรับพิธี
  รับพระราชทานเครื่องราชฯ ช
  ั้นสายสะพาย (ผู้มีรายชื่อใ
@@ -1355,7 +1355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] อบรม AI หลักสูตร 1: ส
  ื่อสุขภาพและแอปต้นแบบด้ว
  ย AI (สำหรับผู้สมัคร)
@@ -1384,7 +1384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งรายชื่อองค์กร
  รอบรู้ด้านสุขภาพ ≥2 องค์กร (
  HLO เขต 3)
@@ -1413,7 +1413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] จังหวัดส่งรายชื่
  อองค์กรเป้าหมาย HLO ปี 2570 ให้ศ
  ูนย์อนามัยที่ 3
@@ -1443,7 +1443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] แจ้งแผนขอรับประเ
  มินซ้ำ (Re-Accreditation) YFHS / มาตรฐานป้
  องกันตั้งครรภ์ในวัยรุ่นร
@@ -1475,7 +1475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] รายงาน PMQA รอบ 3 เดือ
  น ที่ pmqa.moph.go.th (15 ธ.ค. 69 – 6 ม.ค. 70)
 DESCRIPTION:หนังสือรับ 804\nผู้รับผิด
@@ -1500,7 +1500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-5@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] แจ้งแก้ไขรายงานป
  ระชุมคณะกรรมการพัฒนาบุคล
  ากร สสจ. ครั้งที่ 8/2569 (ถ้ามี)
@@ -1531,7 +1531,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-7@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ตอบรับประชุม กวป. 
  ครั้งที่ 12/2569 และส่งวาระ/ไฟล
  ์นำเสนอ (ถ้ามี)
@@ -1560,7 +1560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261216-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] หน่วยปฐมพยาบาลเค
  ลื่อนที่ พิธีถวายดอกไม้จั
  นทน์ สนามกีฬาเทศบาลตำบลบ้
@@ -1597,7 +1597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261216-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] วันหยุดราชการกรณ
  ีพิเศษ (พระราชพิธีถวายพระเ
  พลิงพระบรมศพ)
@@ -1624,7 +1624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261217-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] แจ้งแก้ไขรายงานป
  ระชุมคณะกรรมการบริหารทรั
  พยากรบุคคล ครั้งที่ 11/2569 (ถ้า
@@ -1656,7 +1656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261217-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งรายชื่อคณะกรร
  มการ คปสอ.บ้านไร่ ชุดใหม่
 DESCRIPTION:ตามแบบฟอร์ม · ส่งกลุ่ม
@@ -1685,7 +1685,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261217-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งรายงานผลการตร
  วจสอบพัสดุประจำปี 2569 ให้ สส
  จ. ด่วน (เกินกำหนด)
@@ -1715,7 +1715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261208-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ลงทะเบียนตอบรับป
  ระชุมนโยบายและแผนงานสาธา
  รณสุข ปี 2570 (เลื่อนเป็น 22 ธ.ค.)
@@ -1745,7 +1745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งแบบสมัครคัดเล
  ือกข้าราชการพลเรือนดีเด่
  น ปี 2570 (หรือหนังสือแจ้งไม่ป
@@ -1777,7 +1777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-5@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ยืนยันเข้าร่วมปร
  ะชุมเชิงปฏิบัติการรางวัล
  เลิศรัฐ ปี 2570 (ถ้าส่งผลงาน)
@@ -1807,7 +1807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-5@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมชี้แจงแนวท
  างการใช้งานระบบ CL UCCARE (พชอ.) ท
  าง Zoom
@@ -1836,7 +1836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-10@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมสร้างความร
  ่วมมือขับเคลื่อนอาสาสร้า
  งสุขภาพในโรงเรียนส่งเสริ
@@ -1869,7 +1869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-8@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ทำ Token ระบบ Info.go.th (สสอ. 
  + รพ.สต.)
 DESCRIPTION:ผู้ใช้แจ้งในแชท 20 ธ.ค. · 
@@ -1897,7 +1897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261223-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] อสพ. กลุ่ม A เริ่มฝ
  ึกปฏิบัติงานใน รพ.สต./หน่วย
  บริการปฐมภูมิ (23–29 ธ.ค.)
@@ -1926,7 +1926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] หน่วย
  แพทย์เคลื่อนที่ พอ.สว. จ.อุท
  ัยธานี ณ รร.บ้านหินงามสามั
@@ -1961,8 +1961,36 @@ DESCRIPTION:อีก 1 ชั่วโมง: หน่วยแพทย
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20261224-3@ssobanrai.uthai
+DTSTAMP:20261224T084957Z
+SUMMARY:[พัฒนา] ประชุมชี้แจงนโยบ
+ ายของขวัญปีใหม่ สธ. ปี 2570 (Webex)
+DESCRIPTION:13.30–16.30 น. · Meeting number 2552 406 2521 · Password 
+ ดูในหนังสือ · สสอ.หรือผู้แท
+ น + ผอ.รพ.สต.หรือผู้แทนทุกแห
+ ่ง · ลงรับ 23 ธ.ค. 69\nหนังสือรับ 9
+ 24\nผู้รับผิดชอบ: พัฒนา\nรายละ
+ เอียดเต็มดูในหนังสือ e-Office
+DTSTART:20261224T063000Z
+DTEND:20261224T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: ประชุมชี้แจง
+ นโยบายของขวัญปีใหม่ สธ. ปี 2
+ 570 (Webex)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: ประชุมชี้
+ แจงนโยบายของขวัญปีใหม่ สธ.
+  ปี 2570 (Webex)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20261225-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] อบรม AI หลักสูตร 2: โ
  ครงร่างวิจัย R&D ด้วยผู้ช่วย
   AI (สำหรับผู้สมัคร)
@@ -1989,7 +2017,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261225-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] ประชุ
  มคณะกรรมการวางแผนและประเ
  มินผล (กวป.) ครั้งที่ 12/2569
@@ -2017,7 +2045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ประชุมเชิงปฏิบัต
  ิการส่งสมัครรางวัลเลิศรั
  ฐ ปี 2570 (Webex\, 28–29 ธ.ค.)
@@ -2045,7 +2073,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
  กษณ์ + จักริน + จุฑามณี + ศิวร
  ินทร์ + วิวรรธน์] เริ่มแต่งเ
@@ -2080,7 +2108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261230-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] แจ้งแก้ไขรายงานป
  ระชุมกรรมการบริหารและจัด
  หาระบบคอมพิวเตอร์ ครั้งที
@@ -2112,7 +2140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261230-4@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ขอ Token ระบบ Info.go.th และป
  รับปรุงข้อมูลจุดบริการ (สส
  อ. + รพ.สต.)
@@ -2141,7 +2169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-3@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ปิดรับสมัครโครงก
  ารพัฒนาผู้นำการเปลี่ยนผ่
  านระบบสุขภาพดิจิทัล สป.สธ. 
@@ -2172,7 +2200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261231-5@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] ปิดรั
  บสมัครอบรมผู้บริหารสาธาร
  ณสุขอำเภอระดับสูง รุ่น 5 (ถ้
@@ -2207,8 +2235,38 @@ DESCRIPTION:วันนี้: ปิดรับสมัครอบร
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20261231-6@ssobanrai.uthai
+DTSTAMP:20261224T084957Z
+SUMMARY:[พัฒนา] บันทึกข้อมูลทรัพ
+ ยากรสุขภาพ GIS health ปีงบ 2569 ให้เ
+ สร็จ (สสอ. + รพ.สต.)
+DESCRIPTION:gis-health.go.th · ข้อมูล 1 ต.ค. 68 – 30 ก
+ .ย. 69 · ยกเว้นข้อมูลบุคลากรแ
+ ละจำนวนเตียง · คู่มือ moph.link/rJpQC
+ i\nหนังสือรับ 931\nผู้รับผิดชอ
+ บ: พัฒนา\nรายละเอียดเต็มดูใ
+ นหนังสือ e-Office
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: บันทึกข้อมูล
+ ทรัพยากรสุขภาพ GIS health ปีงบ 2569 
+ ให้เสร็จ (สสอ. + รพ.สต.)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: บันทึกข้อมูลทร
+ ัพยากรสุขภาพ GIS health ปีงบ 2569 ให
+ ้เสร็จ (สสอ. + รพ.สต.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20270111-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] อบรม AI หลักสูตร 3: R2R 
  เชื่อมกับระบบพัฒนาคุณภาพ (
  Webex\, สำหรับผู้สมัคร)
@@ -2234,7 +2292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270115-2@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ปิดตอบแบบสอบถามห
  ลักสูตร HR Professional ส่วนภูมิภาค (
  สำนักงาน ก.พ.)
@@ -2260,7 +2318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270119-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ส่งไฟล์นำเสนอนิเ
  ทศงานผสมผสาน รอบ 1 (ภาพรวม CUP 
  บ้านไร่) ทาง QR
@@ -2290,7 +2348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270120-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[พัฒนา] ตรวจรับและส่งผลง
  าน อสพ. ในระบบ CMC รอบ ม.ค. 70 (ทุก
  วันที่ 20)
@@ -2321,7 +2379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270122-1@ssobanrai.uthai
-DTSTAMP:20261222T100515Z
+DTSTAMP:20261224T084957Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา] รับนิ
  เทศงานสาธารณสุขผสมผสาน จ.อ
  ุทัยธานี รอบ 1
