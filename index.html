@@ -89,11 +89,30 @@ main{background:var(--bg);border-inline:1px solid var(--line);min-height:60vh}
 .pend{font-size:14px;color:#9a5b00;font-weight:600}
 .empty{padding:36px 0;text-align:center;color:var(--mute)}
 .more{display:block;margin:18px auto 4px;min-height:44px;padding:0 20px;border:1px solid var(--band);background:#fff;color:var(--band);border-radius:4px;cursor:pointer;font-weight:600}
+.mrow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 16px;margin:18px 0 4px}
+.mrow .more{margin:0}
+.more[hidden]{display:none}
+.igbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
+.igbox label{font-weight:600}
+.igd{min-height:44px;padding:6px 10px;border:1px solid #b9c2bd;border-radius:4px;background:#fff;font-size:16px}
+.igbtn{min-height:44px;padding:0 16px;border:1px solid var(--band);background:var(--band);color:#fff;border-radius:4px;cursor:pointer;font-weight:600}
+.igbtn:disabled{opacity:.6;cursor:default}
+.igmsg{text-align:center;font-size:14px;color:var(--band);min-height:1.4em;margin-top:6px}
+.igout{display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px 0 12px}
+.igout img{width:100%;max-width:420px;height:auto;border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.igout .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.igout a,.igout button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;cursor:pointer;text-decoration:none;font-weight:600;border:1px solid var(--band)}
+.igout a{background:var(--band);color:#fff}.igout button{background:#fff;color:var(--band)}
 @media (max-width:560px){.day{grid-template-columns:64px minmax(0,1fr)}.dblock b{font-size:28px}.ent{grid-template-columns:1fr;gap:0;padding-left:10px}.ent .t{font-weight:600;color:var(--ink)}}
 </style>
   <section id="vList" role="tabpanel" aria-labelledby="tList">
     <div id="list"><div class="empty">กำลังโหลด…</div></div>
-    <button type="button" class="more" id="moreBtn" hidden>แสดงเพิ่มอีก 30 วัน</button>
+    <div class="mrow">
+      <button type="button" class="more" id="moreBtn" hidden>แสดงเพิ่มอีก 30 วัน</button>
+      <div class="igbox"><label for="igDate">อินโฟกราฟิกงานวันที่</label><input type="date" id="igDate" class="igd"><button type="button" class="igbtn" id="igBtn">ดาวน์โหลดอินโฟกราฟิก</button></div>
+    </div>
+    <div class="igmsg" id="igMsg" aria-live="polite"></div>
+    <div class="igout" id="igOut" hidden></div>
   </section>
 
 <style>
@@ -259,6 +278,134 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   $('copyUrl').addEventListener('click',async()=>{
     try{ await navigator.clipboard.writeText($('icsUrl').textContent); $('cMsg').textContent='คัดลอกลิงก์แล้ว'; }
     catch(e){ const r=document.createRange(); r.selectNodeContents($('icsUrl')); const s=getSelection(); s.removeAllRanges(); s.addRange(r); $('cMsg').textContent='เลือกลิงก์ไว้แล้ว กดค้างเพื่อคัดลอก'; }
+  });
+
+  // อินโฟกราฟิกงานรายวัน (A4 แนวตั้ง) สำหรับส่งกลุ่มไลน์
+  const PC={sso:'#44505e',pattana:'#13756d',nongluck:'#a8336a',jakrin:'#2b5d9e',juthamanee:'#a35a06',siwarin:'#6a46ad',wiwat:'#5b7613'};
+  const tint=(hex,a)=>{const n=parseInt(hex.slice(1),16),m=v=>Math.round(v+(255-v)*(1-a));return 'rgb('+m(n>>16)+','+m(n>>8&255)+','+m(n&255)+')';};
+  const SEG=(typeof Intl!=='undefined'&&Intl.Segmenter)?new Intl.Segmenter('th',{granularity:'word'}):null;
+  const segs=s=>SEG?Array.from(SEG.segment(s),x=>x.segment):(s.match(/[^\u0E31\u0E34-\u0E3A\u0E47-\u0E4E][\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]*/g)||[]);
+  function pieces(s){
+    const out=[];
+    String(s).split(/(\s+)/).forEach(ch=>{
+      if(!ch) return; if(/^\s+$/.test(ch)){ out.push(ch); return; }
+      const u=[];
+      segs(ch).forEach(g=>{ const p=u[u.length-1]; if(p!==undefined&&(/[.(“"'/:–\-]$/.test(p)||/^[.)”"',:/–\-]/.test(g)||(/\d$/.test(p)&&/^\d/.test(g)))) u[u.length-1]=p+g; else u.push(g); });
+      out.push(...u);
+    });
+    return out;
+  }
+  function wrap(c,text,w){
+    const out=[]; let line='';
+    const push=()=>{ if(line.trim()) out.push(line.trim()); line=''; };
+    for(const p of pieces(String(text||''))){
+      if(c.measureText(line+p).width<=w){ line+=p; continue; }
+      if(line.trim()) push();
+      if(c.measureText(p).width<=w){ line=p.replace(/^\s+/,''); continue; }
+      for(const ch of Array.from(p)){ if(line&&c.measureText(line+ch).width>w) push(); line+=ch; }
+    }
+    push(); return out;
+  }
+  const RANGE=/(\d{1,2})[.:](\d{2})\s*[–-]\s*(\d{1,2})[.:](\d{2})/;
+  function tlabel(t){
+    const m=RANGE.exec(t.note); if(m) return pad(+m[1])+'.'+m[2]+'–'+pad(+m[3])+'.'+m[4];
+    if(t.time) return t.time.replace(':','.')+' น.';
+    if(/^เริ่ม/.test(t.title)) return 'เริ่มวันนี้';
+    if(/^(ส่ง|รายงาน|ตอบ|ปิด|บันทึก|ครบกำหนด|สมัคร|ลงทะเบียน|แจ้ง)/.test(t.title)) return 'ครบกำหนด';
+    return 'ทั้งวัน';
+  }
+  function detail(t){
+    let n=t.note.split(' · ').filter(x=>!RANGE.test(x)).map(x=>x.replace(/^\s*\d{1,2}[.:]\d{2}\s*น\.?\s*/,'')).filter(x=>x.trim()).join(' · ');
+    if(t.rec) n=(n?n+' · ':'')+'หนังสือรับ '+t.rec;
+    return n;
+  }
+  function groups(d){
+    const L=items.filter(t=>t.date===d&&!t.done).sort((a,b)=>(a.time||'99:99').localeCompare(b.time||'99:99'));
+    const G=new Map();
+    L.forEach(t=>{ const ks=t.who.filter(known), k=(ks.length?ks:['pattana']).join('+'); if(!G.has(k)) G.set(k,[]); G.get(k).push(t); });
+    const idx=k=>k.split('+').length===P.length?-1:P.findIndex(p=>p.k===k.split('+')[0]);
+    return [...G.entries()].sort((a,b)=>idx(a[0])-idx(b[0])||a[0].split('+').length-b[0].split('+').length).map(([k,ts])=>{
+      const ks=k.split('+'), everyone=ks.length===P.length;
+      return {ks,ts,label:everyone?'ทุกคน':ks.map(name).join(' + '),color:everyone?'#0d5c3f':(PC[ks[0]]||PC.pattana)};
+    });
+  }
+  async function renderIG(d){
+    const W=794,H=1123,S=2,X=40,CW=714,FT=H-74,LIM=FT-12;
+    try{ await Promise.all(['600 36px Prompt','500 16px Prompt','400 16px Sarabun','600 16px Sarabun','700 18px Sarabun'].map(f=>document.fonts.load(f))); }catch(e){}
+    const cv=document.createElement('canvas'); cv.width=W*S; cv.height=H*S;
+    const c=cv.getContext('2d'); c.scale(S,S); c.textBaseline='top';
+    const F=(w,s,pr)=>w+' '+s+'px '+(pr?'Prompt, Sarabun, sans-serif':'Sarabun, Tahoma, sans-serif');
+    const rr=(x,y,w,h,r)=>{c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();};
+    const txt=(s,x,y,font,color,lh,size)=>{c.font=font;c.fillStyle=color;c.fillText(s,x,y+(lh-size)/2);};
+    const all=groups(d), N=all.reduce((n,g)=>n+g.ts.length,0);
+    const free=P.filter(p=>!all.some(g=>g.ks.includes(p.k))).map(p=>p.f);
+    function body(gs,f,dr,extra){
+      const PW=104,TX=X+18+PW+12,TW=CW-36-PW-12;
+      const ts=18*f,ds=16*f,ns=20*f,ps=14*f,tl=ts*1.35,dl=ds*1.4,nl=ns*1.3,pl=ps*1.5+8;
+      let y=184;
+      for(const g of gs){
+        const rows=g.ts.map(t=>{ c.font=F('700',ts); const T=wrap(c,t.title,TW); c.font=F('400',ds); const De=wrap(c,detail(t),TW); return {t,T,De,h:Math.max(pl,T.length*tl+(De.length?2+De.length*dl:0))}; });
+        const ch=12+nl+8+rows.reduce((s,r,i)=>s+r.h+(i?17:0),0)+12;
+        let yy=y+12;
+        if(dr){
+          c.fillStyle='#FFFFFF'; rr(X,y,CW,ch,14); c.fill(); c.strokeStyle='#DCE2DA'; c.lineWidth=1; c.stroke();
+          c.fillStyle=g.color; c.beginPath(); c.arc(X+24,yy+nl/2,6,0,Math.PI*2); c.fill();
+          txt(g.label,X+40,yy,F('600',ns,1),g.color,nl,ns);
+        }
+        yy+=nl+8;
+        rows.forEach((r,i)=>{
+          if(i){ if(dr){ c.fillStyle='#E8ECE6'; c.fillRect(X+18,yy+8,CW-36,1); } yy+=17; }
+          if(dr){
+            c.fillStyle=tint(g.color,.12); rr(X+18,yy,PW,pl,8); c.fill();
+            c.font=F('600',ps,1); c.fillStyle=g.color; c.textAlign='center'; c.fillText(tlabel(r.t),X+18+PW/2,yy+4+ps*.25); c.textAlign='left';
+            let ty=yy; r.T.forEach(l=>{ txt(l,TX,ty,F('700',ts),'#1E2A25',tl,ts); ty+=tl; });
+            if(r.De.length){ ty+=2; r.De.forEach(l=>{ txt(l,TX,ty,F('400',ds),'#44524C',dl,ds); ty+=dl; }); }
+          }
+          yy+=r.h;
+        });
+        y+=ch+8;
+      }
+      const lines=[]; if(extra) lines.push(extra);
+      if(!N) lines.push('ไม่มีงานในปฏิทินของวันนี้'); else if(free.length) lines.push('วันนี้ไม่มีงานในปฏิทินของ '+free.join(' · '));
+      const ls=15*f, ll=ls*1.4;
+      lines.forEach(s=>{ c.font=F('400',ls); wrap(c,s,CW).forEach(l=>{ if(dr) txt(l,X,y+2,F('400',ls),'#44524C',ll,ls); y+=ll; }); y+=4; });
+      return y;
+    }
+    let gs=all, f=1, extra='';
+    for(const k of [1,.95,.9,.85,.8,.75]){ f=k; if(body(gs,f,false,'')<=LIM) break; }
+    if(body(gs,f,false,'')>LIM){ let cut=0; while(gs.length>1&&body(gs,f,false,'x')>LIM){ cut+=gs[gs.length-1].ts.length; gs=gs.slice(0,-1); } if(cut) extra='และอีก '+cut+' งาน ดูได้ในเว็บปฏิทิน'; }
+    c.fillStyle='#F3F5F1'; c.fillRect(0,0,W,H);
+    c.fillStyle='#0d5c3f'; c.fillRect(0,0,W,162); c.fillStyle='#C9A227'; c.fillRect(0,162,W,6);
+    txt('สรุปงานประจำวัน · ใครทำอะไร ไปที่ไหน',X,40,F('500',16,1),'#E9DDB8',26,16);
+    c.font=F('600',15); const bw=c.measureText('สสอ.บ้านไร่').width+28;
+    c.fillStyle='#E9DDB8'; rr(X+CW-bw,40,bw,26,13); c.fill(); txt('สสอ.บ้านไร่',X+CW-bw+14,40,F('600',15),'#0d5c3f',26,15);
+    const H1=fmt(d,{weekday:'long',day:'numeric',month:'long',year:'numeric'}); let hs=36; c.font=F('600',hs,1);
+    while(c.measureText(H1).width>CW&&hs>24){ hs--; c.font=F('600',hs,1); }
+    txt(H1,X,72,F('600',hs,1),'#FFFFFF',44,hs);
+    txt(N?'งานในปฏิทิน '+N+' รายการ แยกตามผู้รับผิดชอบ':'ไม่มีงานในปฏิทิน',X,120,F('400',16),'#D7E6DF',22,16);
+    body(gs,f,true,extra);
+    c.fillStyle='#FFFFFF'; c.fillRect(0,FT,W,H-FT); c.fillStyle='#DCE2DA'; c.fillRect(0,FT,W,1);
+    txt('กดรับทราบงานได้ที่ sasukbanrai.github.io/banrai-calendar',X,FT+12,F('600',16,1),'#0d5c3f',22,16);
+    return await new Promise((res,rej)=>cv.toBlob(b=>b?res(b):rej(new Error('toBlob')),'image/png'));
+  }
+  { const n=new Date(); n.setDate(n.getDate()+1); $('igDate').value=iso(n); }
+  let igUrl='';
+  $('igBtn').addEventListener('click',async()=>{
+    const d=$('igDate').value, msg=$('igMsg'), b=$('igBtn');
+    if(!/^\d{4}-\d\d-\d\d$/.test(d)){ msg.textContent='กรุณาเลือกวันที่'; return; }
+    if(!items.length){ msg.textContent='ยังโหลดข้อมูลไม่เสร็จ ลองอีกครั้ง'; return; }
+    b.disabled=true; msg.textContent='กำลังสร้างอินโฟกราฟิก…';
+    try{
+      const blob=await renderIG(d);
+      if(igUrl) URL.revokeObjectURL(igUrl); igUrl=URL.createObjectURL(blob);
+      const fn='งาน-สสอ.บ้านไร่-'+d+'.png';
+      const out=$('igOut'); out.hidden=false;
+      out.innerHTML='<img alt="อินโฟกราฟิกงานวันที่ '+esc(fmt(d,{day:'numeric',month:'long',year:'numeric'}))+'" src="'+igUrl+'"><div class="row"><a href="'+igUrl+'" download="'+esc(fn)+'">ดาวน์โหลดอีกครั้ง</a><button type="button" id="igCopy">คัดลอกรูปไปวางในไลน์</button></div>';
+      const a=document.createElement('a'); a.href=igUrl; a.download=fn; document.body.appendChild(a); a.click(); a.remove();
+      msg.textContent='สร้างแล้ว ถ้าไฟล์ไม่ดาวน์โหลดเอง กดค้างที่รูปหรือคลิกขวาเพื่อบันทึกรูป';
+      $('igCopy').onclick=async()=>{ try{ await navigator.clipboard.write([new ClipboardItem({'image/png':blob})]); msg.textContent='คัดลอกรูปแล้ว วางในแชทไลน์ได้เลย'; }catch(e){ msg.textContent='เบราว์เซอร์นี้คัดลอกรูปไม่ได้ ให้กดดาวน์โหลดแทน'; } };
+    }catch(e){ msg.textContent='สร้างอินโฟกราฟิกไม่สำเร็จ ลองอีกครั้ง'; }
+    b.disabled=false;
   });
 
   drawSub();
