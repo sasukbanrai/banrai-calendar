@@ -389,7 +389,8 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
     return await new Promise((res,rej)=>cv.toBlob(b=>b?res(b):rej(new Error('toBlob')),'image/png'));
   }
   { const n=new Date(); n.setDate(n.getDate()+1); $('igDate').value=iso(n); }
-  let igUrl='';
+  let igUrl='', DL=null;
+  setTimeout(()=>{ try{ if(window.claude&&typeof window.claude.use==='function') window.claude.use('downloads').then(n=>{DL=n;}).catch(()=>{}); }catch(e){} },0);
   $('igBtn').addEventListener('click',async()=>{
     const d=$('igDate').value, msg=$('igMsg'), b=$('igBtn');
     if(!/^\d{4}-\d\d-\d\d$/.test(d)){ msg.textContent='กรุณาเลือกวันที่'; return; }
@@ -401,8 +402,13 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
       const fn='งาน-สสอ.บ้านไร่-'+d+'.png';
       const out=$('igOut'); out.hidden=false;
       out.innerHTML='<img alt="อินโฟกราฟิกงานวันที่ '+esc(fmt(d,{day:'numeric',month:'long',year:'numeric'}))+'" src="'+igUrl+'"><div class="row"><a href="'+igUrl+'" download="'+esc(fn)+'">ดาวน์โหลดอีกครั้ง</a><button type="button" id="igCopy">คัดลอกรูปไปวางในไลน์</button></div>';
-      const a=document.createElement('a'); a.href=igUrl; a.download=fn; document.body.appendChild(a); a.click(); a.remove();
-      msg.textContent='สร้างแล้ว ถ้าไฟล์ไม่ดาวน์โหลดเอง กดค้างที่รูปหรือคลิกขวาเพื่อบันทึกรูป';
+      const save=async()=>{
+        if(DL){ try{ await DL.save({filename:fn,data:blob}); msg.textContent='บันทึกไฟล์แล้ว'; }catch(e){ msg.textContent=(e&&e.code==='declined')?'ยกเลิกการบันทึกไฟล์':'บันทึกไฟล์ไม่ได้ในหน้านี้ ให้กดค้างที่รูปหรือคลิกขวาเพื่อบันทึกรูป'; } return; }
+        const a=document.createElement('a'); a.href=igUrl; a.download=fn; document.body.appendChild(a); a.click(); a.remove();
+        msg.textContent='สร้างแล้ว ถ้าไฟล์ไม่ดาวน์โหลดเอง กดค้างที่รูปหรือคลิกขวาเพื่อบันทึกรูป';
+      };
+      out.querySelector('a').addEventListener('click',e=>{ if(DL){ e.preventDefault(); save(); } });
+      await save();
       $('igCopy').onclick=async()=>{ try{ await navigator.clipboard.write([new ClipboardItem({'image/png':blob})]); msg.textContent='คัดลอกรูปแล้ว วางในแชทไลน์ได้เลย'; }catch(e){ msg.textContent='เบราว์เซอร์นี้คัดลอกรูปไม่ได้ ให้กดดาวน์โหลดแทน'; } };
     }catch(e){ msg.textContent='สร้างอินโฟกราฟิกไม่สำเร็จ ลองอีกครั้ง'; }
     b.disabled=false;
