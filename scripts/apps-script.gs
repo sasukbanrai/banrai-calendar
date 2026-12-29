@@ -21,9 +21,10 @@ function extra_(create) {
 function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function safe_(s, n) { s = String(s || '').replace(/[\r\n\t]+/g, ' ').trim().slice(0, n || 200); return /^[=+\-@]/.test(s) ? "'" + s : s; }
 function txt_(v) { return String(v == null ? '' : v).replace(/^'/, ''); }
-function iso_(v) { return v instanceof Date ? v.toISOString() : String(v || ''); }
-function ymd_(v) { return v instanceof Date ? Utilities.formatDate(v, ss_().getSpreadsheetTimeZone(), 'yyyy-MM-dd') : txt_(v).slice(0, 10); }
-function hm_(v) { return v instanceof Date ? Utilities.formatDate(v, ss_().getSpreadsheetTimeZone(), 'HH:mm') : txt_(v).slice(0, 5); }
+function isDate_(v) { return !!v && typeof v === 'object' && typeof v.getTime === 'function' && !isNaN(v.getTime()); }
+function iso_(v) { return isDate_(v) ? new Date(v.getTime()).toISOString() : String(v || ''); }
+function ymd_(v) { return isDate_(v) ? Utilities.formatDate(v, ss_().getSpreadsheetTimeZone(), 'yyyy-MM-dd') : txt_(v).slice(0, 10); }
+function hm_(v) { return isDate_(v) ? Utilities.formatDate(v, ss_().getSpreadsheetTimeZone(), 'HH:mm') : txt_(v).slice(0, 5); }
 
 function doGet() {
   const rows = sheet_().getDataRange().getValues().slice(1);
@@ -34,7 +35,7 @@ function doGet() {
     if (!r[0] || String(r[10]) === 'ลบ') return;
     extras.push({id: String(r[0]), at: iso_(r[1]), date: ymd_(r[2]), time: hm_(r[3]), title: txt_(r[4]), note: txt_(r[5]), who: String(r[6]), by: String(r[8]), done: String(r[10]) === 'เสร็จแล้ว'});
   });
-  return json_({ok: true, acks: acks, extras: extras});
+  return json_({ok: true, v: 2, acks: acks, extras: extras});
 }
 
 function doPost(e) {
