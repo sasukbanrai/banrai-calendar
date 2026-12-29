@@ -6,6 +6,13 @@
 <title>ปฏิทินงานตามหนังสือราชการ | สสอ.บ้านไร่</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0d5c3f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="แจ้งงาน">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="description" content="ปฏิทินงานตามหนังสือราชการ สำนักงานสาธารณสุขอำเภอบ้านไร่ จังหวัดอุทัยธานี สำหรับเจ้าหน้าที่">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -435,13 +442,18 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   });
 
   drawSub();
-  fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok) throw new Error(r.status); return r.json();}).then(j=>{
+  let lastLoad=0;
+  const loadData=()=>{ lastLoad=Date.now(); return fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok) throw new Error(r.status); return r.json();}).then(j=>{
     items=(Array.isArray(j.items)?j.items:[]).filter(t=>t&&typeof t.date==='string').map(t=>Object.assign({},t,{who:Array.isArray(t.who)&&t.who.length?t.who.map(String):['pattana'],title:String(t.title||''),time:String(t.time||''),note:String(t.note||''),rec:String(t.rec||'')}));
     const m=/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(String(j.updated||''));
     $('upd').textContent=m?'ข้อมูล ณ '+new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString('th-TH',{day:'numeric',month:'long',year:'numeric'})+' เวลา '+m[4]+'.'+m[5]+' น.':'';
     draw();
+    if(ackUrl){ loadAcks(); return; }
     fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(c=>{ const u=String((c&&c.ackUrl)||''); if(/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u)){ ackUrl=u; draw(); loadAcks(); } }).catch(()=>{});
-  }).catch(()=>{$('upd').textContent='โหลดข้อมูลไม่สำเร็จ'; $('list').innerHTML='<div class="empty">โหลดข้อมูลไม่สำเร็จ ลองเปิดใหม่อีกครั้ง</div>';});
+  }).catch(()=>{ if(items.length) return; $('upd').textContent='โหลดข้อมูลไม่สำเร็จ'; $('list').innerHTML='<div class="empty">โหลดข้อมูลไม่สำเร็จ ลองเปิดใหม่อีกครั้ง</div>';}); };
+  loadData();
+  // เปิดแอปจากหน้าจอโฮมค้างไว้ กลับมาใช้อีกครั้งให้โหลดงานล่าสุดเอง
+  document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&Date.now()-lastLoad>3*60*1000) loadData(); });
 }
 </script>
 </body>
