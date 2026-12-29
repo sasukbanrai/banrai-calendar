@@ -74,6 +74,21 @@ main{background:var(--bg);border-inline:1px solid var(--line);min-height:60vh}
     <span class="pend" id="pend"></span>
   </div>
   <div class="legend" id="legend"></div>
+  <div class="addw" id="addW" hidden>
+    <button type="button" class="addb" id="addBtn">+ เพิ่มงานอื่น</button>
+    <form class="addf" id="addF" hidden>
+      <div class="fr"><label for="aT">ชื่องาน</label><input id="aT" maxlength="150" required autocomplete="off" placeholder="เช่น ลงพื้นที่ติดตามงาน หมู่ 5"></div>
+      <div class="fg">
+        <div class="fr"><label for="aD">วันที่</label><input type="date" id="aD" required></div>
+        <div class="fr"><label for="aH">เวลา (ถ้ามี)</label><input type="time" id="aH"></div>
+        <div class="fr"><label for="aW">ผู้รับผิดชอบ</label><select id="aW"></select></div>
+      </div>
+      <div class="fr"><label for="aN">รายละเอียด / สถานที่ (ถ้ามี)</label><input id="aN" maxlength="300" autocomplete="off"></div>
+      <p class="fh">งานที่เพิ่มเองจะเห็นเมื่อเลือกชื่อผู้รับผิดชอบเท่านั้น ไม่ขึ้นในหน้า "ทุกคน" และไม่อยู่ในอินโฟกราฟิก · ไม่ควรใส่ข้อมูลลับหรือข้อมูลส่วนตัวของผู้รับบริการ</p>
+      <div class="fb"><button type="submit" class="b1" id="aSave">บันทึกงาน</button><button type="button" class="b2" id="aCancel">ยกเลิก</button></div>
+    </form>
+    <div class="amsg" id="aMsg" aria-live="polite"></div>
+  </div>
   <div class="tabs" role="tablist">
     <button type="button" role="tab" id="tList" aria-selected="true" aria-controls="vList">รายการงาน</button>
     <button type="button" role="tab" id="tMonth" aria-selected="false" aria-controls="vMonth">ปฏิทินรายเดือน</button>
@@ -122,6 +137,22 @@ main{background:var(--bg);border-inline:1px solid var(--line);min-height:60vh}
 .igout .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .igout a,.igout button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;cursor:pointer;text-decoration:none;font-weight:600;border:1.5px solid var(--pri)}
 .igout a{background:var(--pri);color:#fff}.igout button{background:#fff;color:var(--pri)}
+.addw{margin-top:14px}
+.addb{min-height:44px;padding:0 20px;border:2px dashed var(--pri);background:#f1f9f4;color:var(--pri);border-radius:999px;cursor:pointer;font-weight:700;font-size:16px}
+.addf{margin-top:10px;padding:16px;border-radius:14px;background:#f1f9f4;border:1.5px solid #bfdccb;display:grid;gap:12px;max-width:760px}
+.addf[hidden],.addb[hidden],.addw[hidden]{display:none}
+.addf .fr{display:grid;gap:4px}.addf label{font-weight:600;font-size:15px}
+.addf input,.addf select{min-height:44px;padding:6px 10px;border:1.5px solid #9fb3a8;border-radius:8px;background:#fff;font:inherit;font-size:16px;width:100%}
+.addf .fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.addf .fh{margin:0;font-size:13px;color:var(--ink2)}
+.addf .fb{display:flex;flex-wrap:wrap;gap:8px}
+.amsg{font-size:14px;color:var(--pri);font-weight:600;min-height:1.4em;margin-top:6px}
+.xb{display:inline-flex;align-items:center;min-height:28px;padding:0 10px;border-radius:999px;background:#fff;border:1.5px dashed var(--c);color:var(--cd);font-size:13px;font-weight:600}
+.xact{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.xact button{min-height:36px;padding:0 14px;border-radius:999px;font-weight:600;cursor:pointer;border:1.5px solid var(--pri);background:#fff;color:var(--pri);font-size:14px}
+.xact button.del{border-color:#b91c1c;color:#b91c1c}.xact button.del.arm{background:#b91c1c;color:#fff}
+.xact button:disabled{opacity:.6;cursor:default}
+@media (max-width:560px){.addf .fg{grid-template-columns:1fr 1fr}.addf .fg .fr:last-child{grid-column:1/-1}}
 @media (max-width:560px){.day{grid-template-columns:58px minmax(0,1fr);gap:0 8px}.dblock b{width:48px;height:48px;font-size:24px}.dblock span{font-size:14px}.ent{padding:10px 10px 10px 12px;border-left-width:5px}.tabs{display:flex}.tabs button{flex:1;padding:8px 10px}}
 </style>
   <section id="vList" role="tabpanel" aria-labelledby="tList">
@@ -207,13 +238,19 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   const name=k=>(P.find(p=>p.k===k)||{}).f||k;
   const col=t=>'var(--p-'+(known(t.who[0])?t.who[0]:'pattana')+')';
   let items=[],who='all',span=30,view='list';
-  let ackUrl='', acks={};
+  let ackUrl='', acks={}, extras=[], xOK=false;
+  const XID=/^u\d{13}-[a-z0-9]{2,6}$/;
+  const normX=(x,pend)=>({id:String(x.id),date:String(x.date||'').slice(0,10),time:String(x.time||'').slice(0,5),title:String(x.title||''),note:String(x.note||''),who:[String(x.who)],by:String(x.by||''),done:!!x.done,rec:'',x:true,pend:pend?Date.now():0});
+  try{ const m=JSON.parse(localStorage.getItem('staffcal-extras')||'[]'); if(Array.isArray(m)) extras=m.filter(x=>x&&XID.test(String(x.id))&&known(String((x.who||[])[0]))).map(x=>Object.assign(normX(Object.assign({},x,{who:x.who[0]})),{pend:x.pend||0})); }catch(e){}
+  const saveX=()=>{ try{ localStorage.setItem('staffcal-extras',JSON.stringify(extras)); }catch(e){} };
+  const post=o=>fetch(ackUrl,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o)});
+  const selfX=t=>t.x&&t.by===t.who[0];
   const akey=(id,k)=>id+'|'+k;
   try{ const m=JSON.parse(localStorage.getItem('staffcal-acks')||'{}'); if(m&&typeof m==='object') acks=m; }catch(e){}
   const saveLocal=()=>{ try{ localStorage.setItem('staffcal-acks',JSON.stringify(acks)); }catch(e){} };
   const tstr=iso=>{ const d=new Date(iso); return isNaN(d)?'':d.toLocaleDateString('th-TH',{day:'numeric',month:'short'})+' '+pad(d.getHours())+'.'+pad(d.getMinutes())+' น.'; };
   function ackHtml(t){
-    if(!ackUrl||t.done) return '';
+    if(!ackUrl||t.done||selfX(t)) return '';
     const ks=t.who.filter(known); if(!ks.length) return '';
     let h=ks.map(k=>{ const a=acks[akey(t.id,k)]; return a?'<span class="ok">✓ '+esc(name(k))+' รับทราบแล้ว '+esc(tstr(a))+'</span>':'<span class="no">'+esc(name(k))+' ยังไม่กดรับทราบ</span>'; }).join('');
     if(who!=='all'&&ks.includes(who)&&!acks[akey(t.id,who)]) h+='<button type="button" class="ackb" data-ack="'+esc(t.id)+'">กดรับทราบ</button>';
@@ -223,12 +260,21 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
     $('pend').className='pend';
     if(!ackUrl||who==='all'){ $('pend').textContent=''; return; }
     const today=iso(new Date());
-    const n=items.filter(t=>!t.done&&t.date>=today&&t.who.includes(who)&&!acks[akey(t.id,who)]).length;
+    const n=items.concat(vis()).filter(t=>!t.done&&!selfX(t)&&t.date>=today&&t.who.includes(who)&&!acks[akey(t.id,who)]).length;
     $('pend').textContent=n?'ยังไม่กดรับทราบ '+n+' งาน':'รับทราบครบทุกงานแล้ว'; if(!n) $('pend').className='pend okp';
   }
   async function loadAcks(){
     if(!ackUrl) return;
-    try{ const j=await (await fetch(ackUrl,{cache:'no-store'})).json(); if(j&&Array.isArray(j.acks)){ const m={}; j.acks.forEach(a=>{ if(a&&a.id&&a.who) m[akey(String(a.id),String(a.who))]=String(a.at||''); }); acks=Object.assign({},acks,m); saveLocal(); draw(); } }catch(e){}
+    try{ const j=await (await fetch(ackUrl,{cache:'no-store'})).json();
+      if(j&&Array.isArray(j.acks)){ const m={}; j.acks.forEach(a=>{ if(a&&a.id&&a.who) m[akey(String(a.id),String(a.who))]=String(a.at||''); }); acks=Object.assign({},acks,m); saveLocal(); }
+      if(j&&Array.isArray(j.extras)){
+        xOK=true;
+        const srv=j.extras.filter(x=>x&&XID.test(String(x.id))&&known(String(x.who))&&/^\d{4}-\d\d-\d\d$/.test(String(x.date))).map(x=>normX(x));
+        const ids=new Set(srv.map(x=>x.id)), now=Date.now();
+        extras=srv.concat(extras.filter(x=>x.pend&&!ids.has(x.id)&&now-x.pend<120000)); saveX();
+      }
+      draw();
+    }catch(e){}
   }
   const t0=new Date(); let sel=iso(t0), mon=new Date(t0.getFullYear(),t0.getMonth(),1);
   try{const w=localStorage.getItem('staffcal-who'); if(w==='all'||known(w)) who=w;}catch(e){}
@@ -239,14 +285,17 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   $('legend').addEventListener('click',e=>{const b=e.target.closest('button[data-w]'); if(!b) return; $('who').value=b.dataset.w; $('who').dispatchEvent(new Event('change'));});
   const drawLegend=()=>$('legend').querySelectorAll('button[data-w]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.w===who)));
 
-  const mine=()=>items.filter(t=>who==='all'||t.who.includes(who));
+  const vis=()=>who==='all'?[]:extras.filter(x=>x.who[0]===who);
+  const tk2=t=>t.date+' '+(t.time||'99:99');
+  const mine=()=>items.filter(t=>who==='all'||t.who.includes(who)).concat(vis()).sort((a,b)=>tk2(a)<tk2(b)?-1:tk2(a)>tk2(b)?1:0);
   function ent(t){
     const ow=t.who.filter(known);
     return '<div class="ent'+(t.done?' done':'')+'" style="--c:'+col(t)+'"><div class="hd"><span class="t">'+esc(t.time?t.time.replace(':','.')+' น.':'ทั้งวัน')+'</span>'+
       (ow.length?ow.map(k=>'<b class="o" style="--c:var(--p-'+k+')">'+esc(name(k))+'</b>').join(''):'<b class="o" style="--c:var(--p-pattana)">-</b>')+
-      (t.rec?'<span class="rec">หนังสือรับที่ '+esc(t.rec)+'</span>':'')+(t.done?'<span class="dn2">เสร็จแล้ว</span>':'')+'</div>'+
+      (t.rec?'<span class="rec">หนังสือรับที่ '+esc(t.rec)+'</span>':'')+(t.x?'<span class="xb">'+esc(selfX(t)?'งานเพิ่มเอง':'มอบโดย '+name(t.by))+'</span>':'')+(t.done?'<span class="dn2">เสร็จแล้ว</span>':'')+'</div>'+
       '<h3>'+esc(t.title)+'</h3>'+
-      (t.note?'<div class="n">'+esc(t.note)+'</div>':'')+ackHtml(t)+'</div>';
+      (t.note?'<div class="n">'+esc(t.note)+'</div>':'')+ackHtml(t)+
+      (t.x&&ackUrl?'<div class="xact">'+(t.done?'<button type="button" data-xa="undo" data-xid="'+esc(t.id)+'">ยังไม่เสร็จ</button>':'<button type="button" data-xa="done" data-xid="'+esc(t.id)+'">✓ ทำเสร็จแล้ว</button>')+'<button type="button" class="del" data-xa="del" data-xid="'+esc(t.id)+'">ลบ</button></div>':'')+'</div>';
   }
   function dayRow(date,list){
     const d=D(date), today=iso(new Date());
@@ -283,7 +332,11 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
     const u=ICS+(who==='all'?'all':who)+'.ics';
     $('icsUrl').textContent=u; $('webcal').href=u.replace(/^https:/,'webcal:'); $('sWho').textContent=who==='all'?'ทุกคน':name(who);
   }
-  function draw(){ if(view==='list') drawList(); else drawMonth(); drawSub(); drawPend(); drawLegend(); }
+  function drawAdd(){
+    const on=xOK&&!!ackUrl&&who!=='all'; $('addW').hidden=!on; if(!on) return;
+    $('addBtn').textContent='+ เพิ่มงานอื่นของ '+name(who);
+  }
+  function draw(){ if(view==='list') drawList(); else drawMonth(); drawSub(); drawPend(); drawLegend(); drawAdd(); }
   function setView(v){ view=v; $('vList').hidden=v!=='list'; $('vMonth').hidden=v!=='month'; $('tList').setAttribute('aria-selected',String(v==='list')); $('tMonth').setAttribute('aria-selected',String(v==='month')); draw(); }
 
   $('who').addEventListener('change',e=>{who=e.target.value; try{localStorage.setItem('staffcal-who',who);}catch(err){} draw();});
@@ -295,12 +348,38 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   $('mToday').onclick=()=>{const t=new Date(); mon=new Date(t.getFullYear(),t.getMonth(),1); sel=iso(t); drawMonth();};
   document.querySelector('main').addEventListener('click',async e=>{
     const b=e.target.closest('button[data-ack]'); if(!b||!ackUrl||who==='all') return;
-    const t=items.find(x=>x.id===b.dataset.ack); if(!t) return;
+    const t=items.concat(extras).find(x=>x.id===b.dataset.ack); if(!t) return;
     b.disabled=true; b.textContent='กำลังบันทึก…';
     try{
       await fetch(ackUrl,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({id:t.id,who,date:t.date,title:t.title})});
       acks[akey(t.id,who)]=new Date().toISOString(); saveLocal(); draw(); setTimeout(loadAcks,2500);
     }catch(err){ b.disabled=false; b.textContent='บันทึกไม่สำเร็จ ลองอีกครั้ง'; }
+  });
+  $('aW').innerHTML=P.map(p=>'<option value="'+p.k+'">'+esc(p.f)+'</option>').join('');
+  $('addBtn').onclick=()=>{ $('addF').hidden=false; $('addBtn').hidden=true; $('aMsg').textContent=''; $('aW').value=who; if(!$('aD').value) $('aD').value=iso(new Date()); $('aT').focus(); };
+  $('aCancel').onclick=()=>{ $('addF').reset(); $('addF').hidden=true; $('addBtn').hidden=false; };
+  $('addF').addEventListener('submit',async e=>{
+    e.preventDefault(); if(!ackUrl||who==='all') return;
+    const title=$('aT').value.trim(), date=$('aD').value, time=$('aH').value.slice(0,5), owner=$('aW').value, note=$('aN').value.trim();
+    if(!title||!/^\d{4}-\d\d-\d\d$/.test(date)||!known(owner)){ $('aMsg').textContent='กรอกชื่องานและวันที่ให้ครบ'; return; }
+    const id='u'+Date.now()+'-'+(Math.random().toString(36).slice(2,6)+'0000').slice(0,4);
+    $('aSave').disabled=true; $('aMsg').textContent='กำลังบันทึก…';
+    try{
+      await post({action:'add',id,date,time,title,note,who:owner,by:who});
+      extras.push(normX({id,date,time,title,note,who:owner,by:who},true)); saveX();
+      $('addF').reset(); $('addF').hidden=true; $('addBtn').hidden=false;
+      $('aMsg').textContent=owner===who?'บันทึกงานแล้ว':'บันทึกแล้ว งานจะขึ้นในหน้าของ '+name(owner)+' ให้กดรับทราบ';
+      draw(); setTimeout(loadAcks,2500);
+    }catch(err){ $('aMsg').textContent='บันทึกไม่สำเร็จ ตรวจอินเทอร์เน็ตแล้วลองอีกครั้ง'; }
+    $('aSave').disabled=false;
+  });
+  document.querySelector('main').addEventListener('click',async e=>{
+    const b=e.target.closest('button[data-xa]'); if(!b||!ackUrl||who==='all') return;
+    const x=extras.find(v=>v.id===b.dataset.xid), a=b.dataset.xa; if(!x) return;
+    if(a==='del'&&!b.classList.contains('arm')){ b.classList.add('arm'); b.textContent='แตะอีกครั้งเพื่อลบ'; setTimeout(()=>{ if(b.isConnected){ b.classList.remove('arm'); b.textContent='ลบ'; } },3000); return; }
+    b.disabled=true;
+    try{ await post({action:a,id:x.id,by:who}); if(a==='del') extras=extras.filter(v=>v!==x); else x.done=(a==='done'); saveX(); draw(); setTimeout(loadAcks,2500); }
+    catch(err){ b.disabled=false; b.textContent='บันทึกไม่สำเร็จ ลองอีกครั้ง'; }
   });
   $('copyUrl').addEventListener('click',async()=>{
     try{ await navigator.clipboard.writeText($('icsUrl').textContent); $('cMsg').textContent='คัดลอกลิงก์แล้ว'; }
