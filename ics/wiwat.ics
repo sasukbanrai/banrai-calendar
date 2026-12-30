@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261202-1@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[วิวรรธน์] ประชุมชี้แจงก
  ารดำเนินงานสุขภาพจิตและย
  าเสพติด เขต 3 ปี 2570 (Zoom)
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-3@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[วิวรรธน์] ส่งแบบตอบรับป
  ระชุมคณะทำงาน TO BE NUMBER ONE (24 ธ.ค.)
 DESCRIPTION:(อีเมลดูในหนังสือ)\nหนั
@@ -62,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-4@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[วิวรรธน์] ประชุมชี้แจงแ
  นวทางควบคุมการบริโภคผลิต
  ภัณฑ์ยาสูบ เขต 3 (Webex)
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-2@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[วิวรรธน์] ประชุมคณะทำงา
  นโครงการ TO BE NUMBER ONE จ.อุทัยธานี
 DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
@@ -119,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-3@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
  กษณ์ + จักริน + จุฑามณี + ศิวร
  ินทร์ + วิวรรธน์] เริ่มแต่งเ
@@ -154,7 +154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261229-4@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[วิวรรธน์] เริ่มควบคุมเค
  รื่องดื่มแอลกอฮอล์ช่วงปี
  ใหม่ (29 ธ.ค.–4 ม.ค.) ตรวจเตือนแล
@@ -188,8 +188,69 @@ DESCRIPTION:วันนี้: เริ่มควบคุมเคร
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20270108-4@ssobanrai.uthai
+DTSTAMP:20261230T083800Z
+SUMMARY:[วิวรรธน์] ประสาน รพ.บ้าน
+ ไร่/รพ.สต. จัดพยาบาลและหน่ว
+ ยปฐมพยาบาล ค่าย TO BE NUMBER ONE (13–15 ม.
+ ค.)
+DESCRIPTION:ห้วยขาแข้ง คันทรีโฮม ร
+ ีสอร์ท ต.คอกควาย · ผู้เข้าค
+ ่าย 100 คน\nหนังสือรับ 958\nผู้รั
+ บผิดชอบ: วิวรรธน์\nรายละเอี
+ ยดเต็มดูในหนังสือ e-Office
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ประสาน รพ.บ้า
+ นไร่/รพ.สต. จัดพยาบาลและหน่
+ วยปฐมพยาบาล ค่าย TO BE NUMBER ONE (13–15 
+ ม.ค.)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ประสาน รพ.บ้านไ
+ ร่/รพ.สต. จัดพยาบาลและหน่วย
+ ปฐมพยาบาล ค่าย TO BE NUMBER ONE (13–15 ม.ค
+ .)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270113-3@ssobanrai.uthai
+DTSTAMP:20261230T083800Z
+SUMMARY:[วิวรรธน์] หน่วยปฐมพยาบา
+ ล ค่าย TO BE NUMBER ONE จ.อุทัยธานี รุ
+ ่น 1 (13–15 ม.ค.)
+DESCRIPTION:ห้วยขาแข้ง คันทรีโฮม ร
+ ีสอร์ท ต.คอกควาย อ.บ้านไร่ · 
+ เจ้าหน้าที่พยาบาล + ชุดปฐม
+ พยาบาล\nหนังสือรับ 958\nผู้รับ
+ ผิดชอบ: วิวรรธน์\nรายละเอีย
+ ดเต็มดูในหนังสือ e-Office
+DTSTART:20270113T003000Z
+DTEND:20270113T013000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: หน่วยปฐมพยาบ
+ าล ค่าย TO BE NUMBER ONE จ.อุทัยธานี ร
+ ุ่น 1 (13–15 ม.ค.)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: หน่วยปฐมพ
+ ยาบาล ค่าย TO BE NUMBER ONE จ.อุทัยธาน
+ ี รุ่น 1 (13–15 ม.ค.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20270119-2@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[วิวรรธน์] ส่งแบบตอบรับป
  ระกวด TO BE NUMBER ONE IDOL รอบจังหวัด
 DESCRIPTION:(อีเมลดูในหนังสือ) · กิจ
@@ -214,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270121-1@ssobanrai.uthai
-DTSTAMP:20261229T072619Z
+DTSTAMP:20261230T083800Z
 SUMMARY:[วิวรรธน์] ประกวด TO BE NUMBER ONE IDOL
   รุ่น 17 รอบจังหวัด รร.อุทัยธ
  รรมานุวัตรวิทยา
@@ -239,6 +300,40 @@ TRIGGER:-PT1H
 DESCRIPTION:อีก 1 ชั่วโมง: ประกวด TO BE NUM
  BER ONE IDOL รุ่น 17 รอบจังหวัด รร.อุ
  ทัยธรรมานุวัตรวิทยา
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270129-1@ssobanrai.uthai
+DTSTAMP:20261230T083800Z
+SUMMARY:[วิวรรธน์] ทบทวนและปิดสถ
+ านะผู้บำบัดค้างในระบบ บสต.
+  เกิน 1 ปี (กำหนด 31 ม.ค. ตรงวันอ
+ าทิตย์)
+DESCRIPTION:ร่วมกับ รพ.บ้านไร่ · บัน
+ ทึก บสต. ภายใน 7 วันหลังเริ่
+ มบำบัด · ตรวจ บสต. กับ HDC รหัส 
+ ดูในหนังสือ–F19 ให้ตรงกัน\nห
+ นังสือรับ 956\nผู้รับผิดชอบ: ว
+ ิวรรธน์\nรายละเอียดเต็มดูใ
+ นหนังสือ e-Office
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT16H
+DESCRIPTION:พรุ่งนี้: ทบทวนและปิดส
+ ถานะผู้บำบัดค้างในระบบ บส
+ ต. เกิน 1 ปี (กำหนด 31 ม.ค. ตรงวัน
+ อาทิตย์)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT8H
+DESCRIPTION:วันนี้: ทบทวนและปิดสถา
+ นะผู้บำบัดค้างในระบบ บสต. 
+ เกิน 1 ปี (กำหนด 31 ม.ค. ตรงวันอ
+ าทิตย์)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
