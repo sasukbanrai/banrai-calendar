@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261202-1@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] ประชุมชี้แจงก
  ารดำเนินงานสุขภาพจิตและย
  าเสพติด เขต 3 ปี 2570 (Zoom)
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-3@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] ส่งแบบตอบรับป
  ระชุมคณะทำงาน TO BE NUMBER ONE (24 ธ.ค.)
 DESCRIPTION:(อีเมลดูในหนังสือ)\nหนั
@@ -62,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261221-4@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] ประชุมชี้แจงแ
  นวทางควบคุมการบริโภคผลิต
  ภัณฑ์ยาสูบ เขต 3 (Webex)
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261224-2@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] ประชุมคณะทำงา
  นโครงการ TO BE NUMBER ONE จ.อุทัยธานี
 DESCRIPTION:13.30–16.30 น. · ห้องประชุมมหา
@@ -119,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-3@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
  กษณ์ + จักริน + จุฑามณี + ศิวร
  ินทร์ + วิวรรธน์] เริ่มแต่งเ
@@ -154,7 +154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261229-4@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] เริ่มควบคุมเค
  รื่องดื่มแอลกอฮอล์ช่วงปี
  ใหม่ (29 ธ.ค.–4 ม.ค.) ตรวจเตือนแล
@@ -188,8 +188,43 @@ DESCRIPTION:วันนี้: เริ่มควบคุมเคร
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20270114-1@ssobanrai.uthai
+DTSTAMP:20261230T100433Z
+SUMMARY:[จักริน + จุฑามณี + วิวรรธน
+ ์] วิทยากรกลุ่ม การเปลี่ยน
+ แปลงสภาพภูมิอากาศและการป
+ รับตัว (นักเรียน ม.ต้น)
+DESCRIPTION:หนังสือภายนอก ทสจ.อุทั
+ ยธานี · 10.00–15.00 น. · โรงเรียนสว่
+ างอารมณ์วิทยาคม อ.สว่างอาร
+ มณ์ · นักเรียน 80 คน · ส่งแบบต
+ อบรับวิทยากร (ในหนังสือไม่
+ ระบุวันส่ง)\nหนังสือรับ 1075\nผ
+ ู้รับผิดชอบ: จักริน + จุฑามณ
+ ี + วิวรรธน์\nรายละเอียดเต็ม
+ ดูในหนังสือ e-Office
+DTSTART:20270114T030000Z
+DTEND:20270114T080000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: วิทยากรกลุ่ม 
+ การเปลี่ยนแปลงสภาพภูมิอา
+ กาศและการปรับตัว (นักเรียน
+  ม.ต้น)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: วิทยากรกล
+ ุ่ม การเปลี่ยนแปลงสภาพภูม
+ ิอากาศและการปรับตัว (นักเร
+ ียน ม.ต้น)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20270119-2@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] ส่งแบบตอบรับป
  ระกวด TO BE NUMBER ONE IDOL รอบจังหวัด
 DESCRIPTION:(อีเมลดูในหนังสือ) · กิจ
@@ -214,7 +249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270121-1@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] ประกวด TO BE NUMBER ONE IDOL
   รุ่น 17 รอบจังหวัด รร.อุทัยธ
  รรมานุวัตรวิทยา
@@ -242,8 +277,43 @@ DESCRIPTION:อีก 1 ชั่วโมง: ประกวด TO BE NUM
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:t20270127-1@ssobanrai.uthai
+DTSTAMP:20261230T100433Z
+SUMMARY:[จักริน + จุฑามณี + วิวรรธน
+ ์] วิทยากรกลุ่ม ชุมชนต้นแบ
+ บการจัดการขยะมูลฝอยกับกา
+ รลดก๊าซเรือนกระจก
+DESCRIPTION:หนังสือภายนอก ทสจ.อุทั
+ ยธานี · 10.30–15.00 น. · เทศบาลตำบลห
+ าดทนง อ.เมืองอุทัยธานี · ปร
+ ะชาชน 80 คน · ส่งแบบตอบรับวิท
+ ยากร (ในหนังสือไม่ระบุวันส
+ ่ง)\nหนังสือรับ 1076\nผู้รับผิด
+ ชอบ: จักริน + จุฑามณี + วิวรรธ
+ น์\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART:20270127T033000Z
+DTEND:20270127T080000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: วิทยากรกลุ่ม 
+ ชุมชนต้นแบบการจัดการขยะม
+ ูลฝอยกับการลดก๊าซเรือนกร
+ ะจก
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: วิทยากรกล
+ ุ่ม ชุมชนต้นแบบการจัดการข
+ ยะมูลฝอยกับการลดก๊าซเรือ
+ นกระจก
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:t20270129-1@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[วิวรรธน์] ทบทวนและปิดสถ
  านะผู้บำบัดค้างในระบบ บสต.
   เกิน 1 ปี (กำหนด 31 ม.ค. ตรงวันอ

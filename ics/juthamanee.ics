@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t20261124-4@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ตอบรับประชุมเต
  รียมคัดกรองมะเร็งเต้านม/น
  รีเวช (QR)
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261126-3@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ประชุมเตรียมคว
  ามพร้อมคัดกรองมะเร็งเต้า
  นมและมะเร็งนรีเวช (มูลนิธิ
@@ -69,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261130-6@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ตอบรับประชุมพั
  ฒนาศักยภาพคนพิการและผู้ด
  ูแล (QR)
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261202-2@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
  ยภาพคนพิการและผู้ดูแล (Hybrid\, 
  Webex)
@@ -124,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261214-1@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ลงทะเบียนประชุ
  ม D-RTI plus เขต 3 (QR)
 DESCRIPTION:ประชุมจริงวันพฤหัสที่
@@ -151,7 +151,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261215-6@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[สสอ.บ้านไร่ + นงลักษณ์ + จ
  ุฑามณี] สอบ OSCE อสพ. กลุ่ม A
 DESCRIPTION:08.30–16.30 น. · ห้องประชุมสมป
@@ -178,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261217-1@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ประชุมพัฒนาศัก
  ยภาพเครือข่ายป้องกันการบ
  าดเจ็บจากอุบัติเหตุทางถน
@@ -211,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261218-3@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ตอบรับประชุมคณ
  ะกรรมการ DM/HT จังหวัด ครั้งที
  ่ 1/2570 (QR)
@@ -239,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261222-1@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[สสอ.บ้านไร่ + จุฑามณี] ประ
  ชุมคณะกรรมการพัฒนาระบบบร
  ิการสุขภาพด้านเบาหวานและ
@@ -274,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261223-3@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ส่งสิ่งของสนับ
  สนุนงานวันคนพิการสากล (ถ้า
  สนับสนุน)
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261225-6@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[พัฒนา + จุฑามณี] ประชุมเต
  รียมความพร้อม 7 วันอันตราย
  ช่วงปีใหม่ อำเภอบ้านไร่
@@ -334,7 +334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-4@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[พัฒนา + จุฑามณี] สอบอุบัต
  ิเหตุ (7 วันอันตรายปีใหม่)
 DESCRIPTION:ภารกิจอำเภอบ้านไร่ · 09.00
@@ -359,7 +359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-5@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[พัฒนา + จุฑามณี] เปิดด่าน 
  7 วันอันตรายช่วงปีใหม่ อำเ
  ภอบ้านไร่
@@ -387,7 +387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20261228-3@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[สสอ.บ้านไร่ + พัฒนา + นงลั
  กษณ์ + จักริน + จุฑามณี + ศิวร
  ินทร์ + วิวรรธน์] เริ่มแต่งเ
@@ -422,7 +422,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270105-2@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ส่งแบบสำรวจการ
  ป้องกันควบคุมโรคไตในชุมช
  นผ่าน พชอ. (ไตรมาส 1)
@@ -452,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t20270105-3@ssobanrai.uthai
-DTSTAMP:20261230T093321Z
+DTSTAMP:20261230T100433Z
 SUMMARY:[จุฑามณี] ส่งของขวัญเด็ก
  พิเศษ (ศูนย์การศึกษาพิเศษ) 
  ที่ สสจ. (ตามความสมัครใจ)
@@ -478,6 +478,76 @@ TRIGGER:PT8H
 DESCRIPTION:วันนี้: ส่งของขวัญเด็ก
  พิเศษ (ศูนย์การศึกษาพิเศษ) 
  ที่ สสจ. (ตามความสมัครใจ)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270114-1@ssobanrai.uthai
+DTSTAMP:20261230T100433Z
+SUMMARY:[จักริน + จุฑามณี + วิวรรธน
+ ์] วิทยากรกลุ่ม การเปลี่ยน
+ แปลงสภาพภูมิอากาศและการป
+ รับตัว (นักเรียน ม.ต้น)
+DESCRIPTION:หนังสือภายนอก ทสจ.อุทั
+ ยธานี · 10.00–15.00 น. · โรงเรียนสว่
+ างอารมณ์วิทยาคม อ.สว่างอาร
+ มณ์ · นักเรียน 80 คน · ส่งแบบต
+ อบรับวิทยากร (ในหนังสือไม่
+ ระบุวันส่ง)\nหนังสือรับ 1075\nผ
+ ู้รับผิดชอบ: จักริน + จุฑามณ
+ ี + วิวรรธน์\nรายละเอียดเต็ม
+ ดูในหนังสือ e-Office
+DTSTART:20270114T030000Z
+DTEND:20270114T080000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: วิทยากรกลุ่ม 
+ การเปลี่ยนแปลงสภาพภูมิอา
+ กาศและการปรับตัว (นักเรียน
+  ม.ต้น)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: วิทยากรกล
+ ุ่ม การเปลี่ยนแปลงสภาพภูม
+ ิอากาศและการปรับตัว (นักเร
+ ียน ม.ต้น)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t20270127-1@ssobanrai.uthai
+DTSTAMP:20261230T100433Z
+SUMMARY:[จักริน + จุฑามณี + วิวรรธน
+ ์] วิทยากรกลุ่ม ชุมชนต้นแบ
+ บการจัดการขยะมูลฝอยกับกา
+ รลดก๊าซเรือนกระจก
+DESCRIPTION:หนังสือภายนอก ทสจ.อุทั
+ ยธานี · 10.30–15.00 น. · เทศบาลตำบลห
+ าดทนง อ.เมืองอุทัยธานี · ปร
+ ะชาชน 80 คน · ส่งแบบตอบรับวิท
+ ยากร (ในหนังสือไม่ระบุวันส
+ ่ง)\nหนังสือรับ 1076\nผู้รับผิด
+ ชอบ: จักริน + จุฑามณี + วิวรรธ
+ น์\nรายละเอียดเต็มดูในหนัง
+ สือ e-Office
+DTSTART:20270127T033000Z
+DTEND:20270127T080000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:พรุ่งนี้: วิทยากรกลุ่ม 
+ ชุมชนต้นแบบการจัดการขยะม
+ ูลฝอยกับการลดก๊าซเรือนกร
+ ะจก
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:อีก 1 ชั่วโมง: วิทยากรกล
+ ุ่ม ชุมชนต้นแบบการจัดการข
+ ยะมูลฝอยกับการลดก๊าซเรือ
+ นกระจก
 END:VALARM
 END:VEVENT
 END:VCALENDAR
