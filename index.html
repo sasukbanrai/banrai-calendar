@@ -61,7 +61,11 @@ main{background:var(--bg);border-inline:1px solid var(--line);min-height:60vh}
 .tabs{display:inline-flex;gap:4px;padding:4px;background:#e2ede6;border-radius:999px;margin:16px 0 10px}
 .tabs button{border:0;background:none;padding:8px 22px;min-height:44px;cursor:pointer;color:var(--ink2);border-radius:999px;font-family:"Prompt",sans-serif;font-weight:500;font-size:16px}
 .tabs button[aria-selected=true]{background:var(--pri);color:#fff;box-shadow:0 2px 8px rgba(15,122,79,.35)}
-.legend{display:flex;flex-wrap:wrap;gap:8px;padding:14px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:12px 10px;padding:14px 0 0}
+.legend button{position:relative}
+.legend .bd{position:absolute;top:-8px;right:-8px;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#dc2626;color:#fff;font:700 12px/22px "Sarabun",sans-serif;text-align:center;box-shadow:0 0 0 2px #fff;pointer-events:none}
+.nbtn{min-height:36px;padding:0 14px;border:1.5px solid #dc2626;background:#fff;color:#b91c1c;border-radius:999px;cursor:pointer;font-weight:700;font-size:14px}
+.nbtn[hidden]{display:none}
 .legend button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--c);background:#fff;background:color-mix(in srgb,var(--c) 10%,#fff);color:var(--cd);font-weight:600;font-size:15px;cursor:pointer}
 .legend button::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
 .legend button[aria-pressed=true]{background:var(--c);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.18)}
@@ -72,6 +76,7 @@ main{background:var(--bg);border-inline:1px solid var(--line);min-height:60vh}
     <label for="who">แสดงงานของ</label>
     <select class="sel" id="who"></select>
     <span class="pend" id="pend"></span>
+    <button type="button" class="nbtn" id="nBtn" hidden>เปิดตัวเลขแจ้งเตือนบนไอคอนแอป</button>
   </div>
   <div class="legend" id="legend"></div>
   <div class="addw" id="addW" hidden>
@@ -283,7 +288,27 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
   $('who').value=who;
   $('legend').innerHTML='<button type="button" data-w="all" style="--c:var(--pri)">ทุกคน</button>'+P.map(p=>'<button type="button" data-w="'+p.k+'" style="--c:var(--p-'+p.k+')">'+esc(p.f)+'</button>').join('');
   $('legend').addEventListener('click',e=>{const b=e.target.closest('button[data-w]'); if(!b) return; $('who').value=b.dataset.w; $('who').dispatchEvent(new Event('change'));});
-  const drawLegend=()=>$('legend').querySelectorAll('button[data-w]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.w===who)));
+  // จำนวนงานที่ยังไม่กดรับทราบ (วันนี้เป็นต้นไป) ของแต่ละคน
+  const pendOf=k=>{ const today=iso(new Date()); return items.concat(extras.filter(x=>x.who[0]===k)).filter(t=>!t.done&&!selfX(t)&&t.date>=today&&t.who.includes(k)&&!acks[akey(t.id,k)]).length; };
+  const pendAll=()=>P.reduce((a,p)=>a+pendOf(p.k),0);
+  const drawLegend=()=>$('legend').querySelectorAll('button[data-w]').forEach(b=>{
+    const w=b.dataset.w; b.setAttribute('aria-pressed',String(w===who));
+    let bd=b.querySelector('.bd'); const n=ackUrl?(w==='all'?pendAll():pendOf(w)):0;
+    if(!n){ if(bd) bd.remove(); b.removeAttribute('aria-label'); return; }
+    if(!bd){ bd=document.createElement('span'); bd.className='bd'; bd.setAttribute('aria-hidden','true'); b.appendChild(bd); }
+    bd.textContent=n>99?'99+':String(n);
+    b.setAttribute('aria-label',b.firstChild.textContent+' ยังไม่กดรับทราบ '+n+' งาน');
+  });
+  // ตัวเลขบนไอคอนแอปที่หน้าจอโฮม (iPhone/iPad ที่เพิ่มแอปลงหน้าจอโฮม และอนุญาตการแจ้งเตือนแล้ว)
+  const standalone=()=>{ try{ return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true; }catch(e){ return false; } };
+  const canBadge=()=>'setAppBadge' in navigator;
+  function drawBadge(){
+    const nb=$('nBtn');
+    nb.hidden=!(ackUrl&&canBadge()&&standalone()&&'Notification' in window&&Notification.permission==='default');
+    if(!ackUrl||!canBadge()) return;
+    const n=who==='all'?pendAll():pendOf(who);
+    try{ (n?navigator.setAppBadge(n):navigator.clearAppBadge()).catch(()=>{}); }catch(e){}
+  }
 
   const vis=()=>who==='all'?[]:extras.filter(x=>x.who[0]===who);
   const tk2=t=>t.date+' '+(t.time||'99:99');
@@ -336,7 +361,8 @@ footer .in{padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-
     const on=xOK&&!!ackUrl&&who!=='all'; $('addW').hidden=!on; if(!on) return;
     $('addBtn').textContent='+ เพิ่มงานอื่นของ '+name(who);
   }
-  function draw(){ if(view==='list') drawList(); else drawMonth(); drawSub(); drawPend(); drawLegend(); drawAdd(); }
+  function draw(){ if(view==='list') drawList(); else drawMonth(); drawSub(); drawPend(); drawLegend(); drawAdd(); drawBadge(); }
+  $('nBtn').onclick=async()=>{ try{ await Notification.requestPermission(); }catch(e){} drawBadge(); };
   function setView(v){ view=v; $('vList').hidden=v!=='list'; $('vMonth').hidden=v!=='month'; $('tList').setAttribute('aria-selected',String(v==='list')); $('tMonth').setAttribute('aria-selected',String(v==='month')); draw(); }
 
   $('who').addEventListener('change',e=>{who=e.target.value; try{localStorage.setItem('staffcal-who',who);}catch(err){} draw();});
