@@ -96,7 +96,8 @@ def ics(items, calname, stamp):
 if __name__ == '__main__':
     items = load(sys.argv[1])
     now = dt.datetime.now(TZ)
-    json.dump({'updated': now.strftime('%Y-%m-%dT%H:%M'), 'items': items},
+    m = re.search(r"const APPV='([^']+)'", (HERE / 'index.html').read_text(encoding='utf8'))
+    json.dump({'updated': now.strftime('%Y-%m-%dT%H:%M'), 'appv': m.group(1) if m else '', 'items': items},
               open(HERE / 'data.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     stamp = now.astimezone(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     feed = [t for t in items if not t['done']]
